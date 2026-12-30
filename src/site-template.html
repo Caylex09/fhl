@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN" data-site-root="{{SITE_ROOT}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8fa">
+  <meta name="description" content="{{DESCRIPTION}}">
+  <title>{{TITLE}}</title>
+  <link rel="icon" href="{{SITE_ROOT}}assets/wcfhl-official-favicon.ico" type="image/x-icon" sizes="64x64">
+  <link rel="stylesheet" href="{{SITE_ROOT}}assets/site.css">
+  <script defer src="{{SITE_ROOT}}data/catalog.js"></script>
+{{SCRIPTS}}
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="{{SITE_ROOT}}"><span class="brand-icon"><img src="{{SITE_ROOT}}assets/wcfhl-mark.png" alt="" width="34" height="34"></span>忘川工具箱</a>
+      <nav class="site-nav" aria-label="主导航">
+{{NAVIGATION}}
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell{{MAIN_CLASS}}">
+{{CONTENT}}
+  </main>
+  <footer class="shell site-footer">
+    <p class="footer-copyright">《忘川风华录》相关游戏名称、角色与素材的版权归其权利人所有。本工具由热心玩家制作，仅供交流使用。</p>
+    <p class="footer-note">© 2026 忘川工具箱 · Built with <svg class="heart" viewBox="0 0 24 24" width="14" height="14" role="img" aria-label="love"><path fill="currentColor" d="M12 21 3.5 12.6C-2 7 5.7-1 11.3 4.7l.7.7.7-.7C18.3-1 26 7 20.5 12.6Z"></path></svg> by <a href="https://github.com/Caylex09" target="_blank" rel="noopener noreferrer">Caylex</a> · 《忘川风华录》非官方玩家工具</p>
+    <nav class="footer-links" aria-label="页脚链接">
+      <a href="https://github.com/Caylex09/fhl" target="_blank" rel="noopener noreferrer">GitHub 仓库<span class="icon" data-icon="external" aria-hidden="true"></span></a>
+      <a href="https://dream.163.com/">游戏官网<span class="icon" data-icon="external" aria-hidden="true"></span></a>
+    </nav>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,329 @@
+{
+  "version": 1,
+  "chars": [
+    {
+      "id": "goujian",
+      "name": "勾践",
+      "set": "承佑",
+      "status": "主灵韵有参考",
+      "items": [
+        {
+          "part": "冠",
+          "main": "生命加成",
+          "sub": [
+            "忘川风华",
+            "忘川风华",
+            "生命加成",
+            "生命加成"
+          ],
+          "checked": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "note": "",
+          "type": "幽墟",
+          "set": "承佑"
+        },
+        {
+          "part": "衣",
+          "main": "生命加成",
+          "sub": [
+            "忘川风华",
+            "忘川风华",
+            "生命加成",
+            "生命加成"
+          ],
+          "checked": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "note": "",
+          "type": "幽墟",
+          "set": "承佑"
+        },
+        {
+          "part": "靴",
+          "main": "攻击加成",
+          "sub": [
+            "忘川风华",
+            "忘川风华",
+            "攻击加成",
+            "攻击加成"
+          ],
+          "checked": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "note": "",
+          "type": "幽墟",
+          "set": "承佑"
+        },
+        {
+          "part": "饰",
+          "main": "暴击强度",
+          "sub": [
+            "忘川风华",
+            "忘川风华",
+            "暴击强度",
+            "暴击强度"
+          ],
+          "checked": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "note": "",
+          "type": "幽墟",
+          "set": "承佑"
+        },
+        {
+          "part": "佩",
+          "main": "暴击强度",
+          "sub": [
+            "敏捷",
+            "敏捷",
+            "暴击强度",
+            "暴击强度"
+          ],
+          "checked": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "note": "按队伍配速调整；也可改双风华方案。",
+          "type": "幽墟",
+          "set": "承佑"
+        }
+      ]
+    },
+    {
+      "id": "chuzhuang",
+      "name": "楚庄王",
+      "set": "离火",
+      "status": "待确认预设",
+      "items": [
+        {
+          "part": "冠",
+          "main": "生命加成",
+          "sub": [
+            "忘川风华",
+            "忘川风华",
+            "生命加成",
+            "生命加成"
+          ],
+          "checked": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "note": "",
+          "type": "幽墟",
+          "set": "离火"
+        },
+        {
+          "part": "衣",
+          "main": "暴击抵抗",
+          "sub": [
+            "忘川风华",
+            "忘川风华",
+            "暴击抵抗",
+            "暴击抵抗"
+          ],
+          "checked": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "note": "",
+          "type": "幽墟",
+          "set": "离火"
+        },
+        {
+          "part": "靴",
+          "main": "暴击伤害",
+          "sub": [
+            "忘川风华",
+            "忘川风华",
+            "攻击加成",
+            "攻击加成"
+          ],
+          "checked": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "note": "暴伤与攻击加成按配装教程及实战确认。",
+          "type": "幽墟",
+          "set": "离火"
+        },
+        {
+          "part": "饰",
+          "main": "暴击强度",
+          "sub": [
+            "忘川风华",
+            "忘川风华",
+            "暴击强度",
+            "暴击强度"
+          ],
+          "checked": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "note": "",
+          "type": "幽墟",
+          "set": "离火"
+        },
+        {
+          "part": "佩",
+          "main": "暴击强度",
+          "sub": [
+            "敏捷",
+            "敏捷",
+            "暴击强度",
+            "暴击强度"
+          ],
+          "checked": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "note": "离火为直伤输出候选套，尚未核实本名士专属教程。",
+          "type": "幽墟",
+          "set": "离火"
+        }
+      ]
+    },
+    {
+      "id": "xiean",
+      "name": "谢安",
+      "set": "归云",
+      "status": "待确认预设",
+      "items": [
+        {
+          "part": "冠",
+          "main": "生命加成",
+          "sub": [
+            "忘川风华",
+            "忘川风华",
+            "生命加成",
+            "生命加成"
+          ],
+          "checked": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "note": "",
+          "type": "幽墟",
+          "set": "归云"
+        },
+        {
+          "part": "衣",
+          "main": "防御加成",
+          "sub": [
+            "忘川风华",
+            "忘川风华",
+            "防御加成",
+            "防御加成"
+          ],
+          "checked": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "note": "",
+          "type": "幽墟",
+          "set": "归云"
+        },
+        {
+          "part": "靴",
+          "main": "生命",
+          "sub": [
+            "忘川风华",
+            "忘川风华",
+            "敏捷",
+            "敏捷"
+          ],
+          "checked": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "note": "辅助向暂定，具体生命/其他属性以教程和实战为准。",
+          "type": "幽墟",
+          "set": "归云"
+        },
+        {
+          "part": "饰",
+          "main": "防御",
+          "sub": [
+            "忘川风华",
+            "忘川风华",
+            "防御加成",
+            "防御加成"
+          ],
+          "checked": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "note": "",
+          "type": "幽墟",
+          "set": "归云"
+        },
+        {
+          "part": "佩",
+          "main": "防御加成",
+          "sub": [
+            "敏捷",
+            "敏捷",
+            "敏捷",
+            "敏捷"
+          ],
+          "checked": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "note": "配速向暂定，四敏捷不是必须达成的唯一方案。",
+          "type": "幽墟",
+          "set": "归云"
+        }
+      ]
+    }
+  ]
+}

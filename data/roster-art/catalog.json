@@ -1,0 +1,4010 @@
+{
+  "schemaVersion": 1,
+  "source": "已解码的忘川风华录客户端 Sprite",
+  "quality": 84,
+  "sourceRecordCount": 156,
+  "completeImageSetCount": 152,
+  "totalImageCount": 460,
+  "people": [
+    {
+      "name": "卫青",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/weiqing-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "weiqing_a"
+        },
+        "standing": {
+          "src": "data/roster-art/weiqing-standing.webp",
+          "width": 933,
+          "height": 1022,
+          "layer": "初始",
+          "assetName": "weiqing_a"
+        },
+        "card": {
+          "src": "data/roster-art/weiqing-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "weiqing_a"
+        }
+      }
+    },
+    {
+      "name": "项羽",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/xiangyu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "xiangyu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/xiangyu-standing.webp",
+          "width": 1016,
+          "height": 971,
+          "layer": "初始",
+          "assetName": "xiangyu_a"
+        },
+        "card": {
+          "src": "data/roster-art/xiangyu-card.webp",
+          "width": 252,
+          "height": 472,
+          "layer": "初始",
+          "assetName": "xiangyu_a"
+        }
+      }
+    },
+    {
+      "name": "李斯",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/lisi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "lisi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/lisi-standing.webp",
+          "width": 1010,
+          "height": 998,
+          "layer": "初始",
+          "assetName": "lisi_a"
+        },
+        "card": {
+          "src": "data/roster-art/lisi-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "lisi_a"
+        }
+      }
+    },
+    {
+      "name": "嬴政",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/yingzheng-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "yingzheng_a"
+        },
+        "standing": {
+          "src": "data/roster-art/yingzheng-standing.webp",
+          "width": 838,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "yingzheng_a"
+        },
+        "card": {
+          "src": "data/roster-art/yingzheng-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "yingzheng_a"
+        }
+      }
+    },
+    {
+      "name": "张良",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/zhangliang-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "zhangliang_a"
+        },
+        "standing": {
+          "src": "data/roster-art/zhangliang-standing.webp",
+          "width": 1016,
+          "height": 1013,
+          "layer": "初始",
+          "assetName": "zhangliang_a"
+        },
+        "card": {
+          "src": "data/roster-art/zhangliang-card.webp",
+          "width": 252,
+          "height": 468,
+          "layer": "基础",
+          "assetName": "zhangliang_a"
+        }
+      }
+    },
+    {
+      "name": "王昭君",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/wangzhaojun-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "wangzhaojun_a"
+        },
+        "standing": {
+          "src": "data/roster-art/wangzhaojun-standing.webp",
+          "width": 813,
+          "height": 1022,
+          "layer": "初始",
+          "assetName": "wangzhaojun_a"
+        },
+        "card": {
+          "src": "data/roster-art/wangzhaojun-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "wangzhaojun_a"
+        }
+      }
+    },
+    {
+      "name": "孙策",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/sunce-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "sunce_a"
+        },
+        "standing": {
+          "src": "data/roster-art/sunce-standing.webp",
+          "width": 995,
+          "height": 970,
+          "layer": "初始",
+          "assetName": "sunce_a"
+        },
+        "card": {
+          "src": "data/roster-art/sunce-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "sunce_a"
+        }
+      }
+    },
+    {
+      "name": "刘彻",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/liuche-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "liuche_a"
+        },
+        "standing": {
+          "src": "data/roster-art/liuche-standing.webp",
+          "width": 982,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "liuche_a"
+        },
+        "card": {
+          "src": "data/roster-art/liuche-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "liuche_a"
+        }
+      }
+    },
+    {
+      "name": "周瑜",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/zhouyu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "zhouyu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/zhouyu-standing.webp",
+          "width": 1007,
+          "height": 979,
+          "layer": "初始",
+          "assetName": "zhouyu_a"
+        },
+        "card": {
+          "src": "data/roster-art/zhouyu-card.webp",
+          "width": 252,
+          "height": 458,
+          "layer": "初始",
+          "assetName": "zhouyu_a"
+        }
+      }
+    },
+    {
+      "name": "崇音",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/chongyin-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "chongyin_a"
+        },
+        "standing": {
+          "src": "data/roster-art/chongyin-standing.webp",
+          "width": 1013,
+          "height": 1024,
+          "layer": "基础",
+          "assetName": "chongyin_a"
+        },
+        "card": {
+          "src": "data/roster-art/chongyin-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "chongyin_a"
+        }
+      }
+    },
+    {
+      "name": "花木兰",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/huamulan-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "huamulan_a"
+        },
+        "standing": {
+          "src": "data/roster-art/huamulan-standing.webp",
+          "width": 1016,
+          "height": 1012,
+          "layer": "初始",
+          "assetName": "huamulan_a"
+        },
+        "card": {
+          "src": "data/roster-art/huamulan-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "huamulan_a"
+        }
+      }
+    },
+    {
+      "name": "银琰",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/yinyan-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "yinyan_a"
+        },
+        "standing": {
+          "src": "data/roster-art/yinyan-standing.webp",
+          "width": 915,
+          "height": 924,
+          "layer": "基础",
+          "assetName": "yinyan_a"
+        },
+        "card": {
+          "src": "data/roster-art/yinyan-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "yinyan_a"
+        }
+      }
+    },
+    {
+      "name": "谢玄",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/xiexuan-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "xiexuan_a"
+        },
+        "standing": {
+          "src": "data/roster-art/xiexuan-standing.webp",
+          "width": 1016,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "xiexuan_a"
+        },
+        "card": {
+          "src": "data/roster-art/xiexuan-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "xiexuan_a"
+        }
+      }
+    },
+    {
+      "name": "唐伯虎",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/tangbohu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "tangbohu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/tangbohu-standing.webp",
+          "width": 981,
+          "height": 1000,
+          "layer": "初始",
+          "assetName": "tangbohu_a"
+        },
+        "card": {
+          "src": "data/roster-art/tangbohu-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "tangbohu_a"
+        }
+      }
+    },
+    {
+      "name": "王阳明",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/wangyangming-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "wangyangming_a"
+        },
+        "standing": {
+          "src": "data/roster-art/wangyangming-standing.webp",
+          "width": 982,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "wangyangming_a"
+        },
+        "card": {
+          "src": "data/roster-art/wangyangming-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "wangyangming_a"
+        }
+      }
+    },
+    {
+      "name": "郑和",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/zhenghe-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "zhenghe_a"
+        },
+        "standing": {
+          "src": "data/roster-art/zhenghe-standing.webp",
+          "width": 846,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "zhenghe_a"
+        },
+        "card": {
+          "src": "data/roster-art/zhenghe-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "zhenghe_a"
+        }
+      }
+    },
+    {
+      "name": "宋应星",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/songyingxing-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "songyingxing_a"
+        },
+        "standing": {
+          "src": "data/roster-art/songyingxing-standing.webp",
+          "width": 987,
+          "height": 950,
+          "layer": "初始",
+          "assetName": "songyingxing_a"
+        },
+        "card": {
+          "src": "data/roster-art/songyingxing-card.webp",
+          "width": 252,
+          "height": 493,
+          "layer": "基础",
+          "assetName": "songyingxing_a"
+        }
+      }
+    },
+    {
+      "name": "梁红玉",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/lianghongyu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "lianghongyu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/lianghongyu-standing.webp",
+          "width": 1016,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "lianghongyu_a"
+        },
+        "card": {
+          "src": "data/roster-art/lianghongyu-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "lianghongyu_a"
+        }
+      }
+    },
+    {
+      "name": "李清照",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/liqingzhao-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "liqingzhao_a"
+        },
+        "standing": {
+          "src": "data/roster-art/liqingzhao-standing.webp",
+          "width": 809,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "liqingzhao_a"
+        },
+        "card": {
+          "src": "data/roster-art/liqingzhao-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "liqingzhao_a"
+        }
+      }
+    },
+    {
+      "name": "陆游",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/luyou-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "luyou_a"
+        },
+        "standing": {
+          "src": "data/roster-art/luyou-standing.webp",
+          "width": 985,
+          "height": 1007,
+          "layer": "初始",
+          "assetName": "luyou_a"
+        },
+        "card": {
+          "src": "data/roster-art/luyou-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "luyou_a"
+        }
+      }
+    },
+    {
+      "name": "辛弃疾",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/xinqiji-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "xinqiji_a"
+        },
+        "standing": {
+          "src": "data/roster-art/xinqiji-standing.webp",
+          "width": 1016,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "xinqiji_a"
+        },
+        "card": {
+          "src": "data/roster-art/xinqiji-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "xinqiji_a"
+        }
+      }
+    },
+    {
+      "name": "赵匡胤",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/zhaokuangyin-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "zhaokuangyin_a"
+        },
+        "standing": {
+          "src": "data/roster-art/zhaokuangyin-standing.webp",
+          "width": 1002,
+          "height": 995,
+          "layer": "初始",
+          "assetName": "zhaokuangyin_a"
+        },
+        "card": {
+          "src": "data/roster-art/zhaokuangyin-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "zhaokuangyin_a"
+        }
+      }
+    },
+    {
+      "name": "李世民",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/lishimin-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "lishimin_a"
+        },
+        "standing": {
+          "src": "data/roster-art/lishimin-standing.webp",
+          "width": 970,
+          "height": 1019,
+          "layer": "初始",
+          "assetName": "lishimin_a"
+        },
+        "card": {
+          "src": "data/roster-art/lishimin-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "lishimin_a"
+        }
+      }
+    },
+    {
+      "name": "李白",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/libai-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "libai_a"
+        },
+        "standing": {
+          "src": "data/roster-art/libai-standing.webp",
+          "width": 874,
+          "height": 951,
+          "layer": "初始",
+          "assetName": "libai_a"
+        },
+        "card": {
+          "src": "data/roster-art/libai-card.webp",
+          "width": 252,
+          "height": 499,
+          "layer": "初始",
+          "assetName": "libai_a"
+        }
+      }
+    },
+    {
+      "name": "武则天",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/wuzetian-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "wuzetian_a"
+        },
+        "standing": {
+          "src": "data/roster-art/wuzetian-standing.webp",
+          "width": 973,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "wuzetian_a"
+        },
+        "card": {
+          "src": "data/roster-art/wuzetian-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "wuzetian_a"
+        }
+      }
+    },
+    {
+      "name": "玄奘",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/xuanzang-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "xuanzang_a"
+        },
+        "standing": {
+          "src": "data/roster-art/xuanzang-standing.webp",
+          "width": 1011,
+          "height": 964,
+          "layer": "初始",
+          "assetName": "xuanzang_a"
+        },
+        "card": {
+          "src": "data/roster-art/xuanzang-card.webp",
+          "width": 252,
+          "height": 469,
+          "layer": "初始",
+          "assetName": "xuanzang_a"
+        }
+      }
+    },
+    {
+      "name": "杨玉环",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/yangyuhuan-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "yangyuhuan_a"
+        },
+        "standing": {
+          "src": "data/roster-art/yangyuhuan-standing.webp",
+          "width": 1016,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "yangyuhuan_a"
+        },
+        "card": {
+          "src": "data/roster-art/yangyuhuan-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "yangyuhuan_a"
+        }
+      }
+    },
+    {
+      "name": "祖冲之",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/zuchongzhi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "zuchongzhi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/zuchongzhi-standing.webp",
+          "width": 1009,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "zuchongzhi_a"
+        },
+        "card": {
+          "src": "data/roster-art/zuchongzhi-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "zuchongzhi_a"
+        }
+      }
+    },
+    {
+      "name": "高长恭",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/lanlingwang-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "lanlingwang_a"
+        },
+        "standing": {
+          "src": "data/roster-art/lanlingwang-standing.webp",
+          "width": 957,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "lanlingwang_a"
+        },
+        "card": {
+          "src": "data/roster-art/lanlingwang-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "lanlingwang_a"
+        }
+      }
+    },
+    {
+      "name": "屈原",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/quyuan-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "quyuan_a"
+        },
+        "standing": {
+          "src": "data/roster-art/quyuan-standing.webp",
+          "width": 888,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "quyuan_a"
+        },
+        "card": {
+          "src": "data/roster-art/quyuan-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "quyuan_a"
+        }
+      }
+    },
+    {
+      "name": "韩非",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/hanfei-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "hanfei_a"
+        },
+        "standing": {
+          "src": "data/roster-art/hanfei-standing.webp",
+          "width": 966,
+          "height": 960,
+          "layer": "初始",
+          "assetName": "hanfei_a"
+        },
+        "card": {
+          "src": "data/roster-art/hanfei-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "hanfei_a"
+        }
+      }
+    },
+    {
+      "name": "西施",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/xishi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "XiShi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/xishi-standing.webp",
+          "width": 976,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "XiShi_a"
+        },
+        "card": {
+          "src": "data/roster-art/xishi-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "xishi_a"
+        }
+      }
+    },
+    {
+      "name": "黄道婆",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/huangdaopo-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "huangdaopo_a"
+        },
+        "standing": {
+          "src": "data/roster-art/huangdaopo-standing.webp",
+          "width": 1013,
+          "height": 1023,
+          "layer": "初始",
+          "assetName": "huangdaopo_a"
+        },
+        "card": {
+          "src": "data/roster-art/huangdaopo-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "huangdaopo_a"
+        }
+      }
+    },
+    {
+      "name": "李煜",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/liyu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "liyu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/liyu-standing.webp",
+          "width": 1016,
+          "height": 1004,
+          "layer": "初始",
+          "assetName": "liyu_a"
+        },
+        "card": {
+          "src": "data/roster-art/liyu-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "liyu_a"
+        }
+      }
+    },
+    {
+      "name": "曹植",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/caozhi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "caozhi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/caozhi-standing.webp",
+          "width": 935,
+          "height": 962,
+          "layer": "初始",
+          "assetName": "caozhi_a"
+        },
+        "card": {
+          "src": "data/roster-art/caozhi-card.webp",
+          "width": 252,
+          "height": 490,
+          "layer": "基础",
+          "assetName": "caozhi_a"
+        }
+      }
+    },
+    {
+      "name": "赵云",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/zhaoyun-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "zhaoyun_a"
+        },
+        "standing": {
+          "src": "data/roster-art/zhaoyun-standing.webp",
+          "width": 1016,
+          "height": 970,
+          "layer": "初始",
+          "assetName": "zhaoyun_a"
+        },
+        "card": {
+          "src": "data/roster-art/zhaoyun-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "zhaoyun_a"
+        }
+      }
+    },
+    {
+      "name": "司马光",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/simaguang-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "simaguang_a"
+        },
+        "standing": {
+          "src": "data/roster-art/simaguang-standing.webp",
+          "width": 925,
+          "height": 957,
+          "layer": "初始",
+          "assetName": "simaguang_a"
+        },
+        "card": {
+          "src": "data/roster-art/simaguang-card.webp",
+          "width": 252,
+          "height": 489,
+          "layer": "基础",
+          "assetName": "simaguang_a"
+        }
+      }
+    },
+    {
+      "name": "孙武",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/sunwu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "sunwu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/sunwu-standing.webp",
+          "width": 987,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "sunwu_a"
+        },
+        "card": {
+          "src": "data/roster-art/sunwu-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "sunwu_a"
+        }
+      }
+    },
+    {
+      "name": "庄周",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/zhuangzhou-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "zhuangzhou_a"
+        },
+        "standing": {
+          "src": "data/roster-art/zhuangzhou-standing.webp",
+          "width": 997,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "zhuangzhou_a"
+        },
+        "card": {
+          "src": "data/roster-art/zhuangzhou-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "zhuangzhou_a"
+        }
+      }
+    },
+    {
+      "name": "李冰",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/libing-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "libing_a"
+        },
+        "standing": {
+          "src": "data/roster-art/libing-standing.webp",
+          "width": 987,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "libing_a"
+        },
+        "card": {
+          "src": "data/roster-art/libing-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "libing_a"
+        }
+      }
+    },
+    {
+      "name": "李商隐",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/lishangyin-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "lishangyin_a"
+        },
+        "standing": {
+          "src": "data/roster-art/lishangyin-standing.webp",
+          "width": 928,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "lishangyin_a"
+        },
+        "card": {
+          "src": "data/roster-art/lishangyin-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "lishangyin_a"
+        }
+      }
+    },
+    {
+      "name": "汤显祖",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/tangxianzu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "tangxianzu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/tangxianzu-standing.webp",
+          "width": 954,
+          "height": 1005,
+          "layer": "初始",
+          "assetName": "tangxianzu_a"
+        },
+        "card": {
+          "src": "data/roster-art/tangxianzu-card.webp",
+          "width": 252,
+          "height": 482,
+          "layer": "基础",
+          "assetName": "tangxianzu_a"
+        }
+      }
+    },
+    {
+      "name": "姜太公",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/jiangziya-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "jiangziya_a"
+        },
+        "standing": {
+          "src": "data/roster-art/jiangziya-standing.webp",
+          "width": 929,
+          "height": 973,
+          "layer": "初始",
+          "assetName": "jiangziya_a"
+        },
+        "card": {
+          "src": "data/roster-art/jiangziya-card.webp",
+          "width": 252,
+          "height": 497,
+          "layer": "初始",
+          "assetName": "jiangziya_a"
+        }
+      }
+    },
+    {
+      "name": "于谦",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/yuqian-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "yuqian_a"
+        },
+        "standing": {
+          "src": "data/roster-art/yuqian-standing.webp",
+          "width": 1010,
+          "height": 1013,
+          "layer": "初始",
+          "assetName": "yuqian_a"
+        },
+        "card": {
+          "src": "data/roster-art/yuqian-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "yuqian_a"
+        }
+      }
+    },
+    {
+      "name": "刘娥",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/liue-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "liue_a"
+        },
+        "standing": {
+          "src": "data/roster-art/liue-standing.webp",
+          "width": 985,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "liue_a"
+        },
+        "card": {
+          "src": "data/roster-art/liue-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "liue_a"
+        }
+      }
+    },
+    {
+      "name": "陶渊明",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/taoyuanming-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "taoyuanming_a"
+        },
+        "standing": {
+          "src": "data/roster-art/taoyuanming-standing.webp",
+          "width": 998,
+          "height": 1010,
+          "layer": "初始",
+          "assetName": "taoyuanming_a"
+        },
+        "card": {
+          "src": "data/roster-art/taoyuanming-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "taoyuanming_a"
+        }
+      }
+    },
+    {
+      "name": "韩信",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/hanxin-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "hanxin_a"
+        },
+        "standing": {
+          "src": "data/roster-art/hanxin-standing.webp",
+          "width": 1003,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "hanxin_a"
+        },
+        "card": {
+          "src": "data/roster-art/hanxin-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "hanxin_a"
+        }
+      }
+    },
+    {
+      "name": "欧阳修",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/ouyangxiu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "ouyangxiu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/ouyangxiu-standing.webp",
+          "width": 992,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "ouyangxiu_a"
+        },
+        "card": {
+          "src": "data/roster-art/ouyangxiu-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "ouyangxiu_a"
+        }
+      }
+    },
+    {
+      "name": "朱元璋",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/zhuyuanzhang-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "zhuyuanzhang_a"
+        },
+        "standing": {
+          "src": "data/roster-art/zhuyuanzhang-standing.webp",
+          "width": 1012,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "zhuyuanzhang_a"
+        },
+        "card": {
+          "src": "data/roster-art/zhuyuanzhang-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "zhuyuanzhang_a"
+        }
+      }
+    },
+    {
+      "name": "王安石",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/wanganshi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "wanganshi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/wanganshi-standing.webp",
+          "width": 1002,
+          "height": 1002,
+          "layer": "初始",
+          "assetName": "wanganshi_a"
+        },
+        "card": {
+          "src": "data/roster-art/wanganshi-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "wanganshi_a"
+        }
+      }
+    },
+    {
+      "name": "张骞",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/zhangqian-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "zhangqian_a"
+        },
+        "standing": {
+          "src": "data/roster-art/zhangqian-standing.webp",
+          "width": 1001,
+          "height": 976,
+          "layer": "初始",
+          "assetName": "zhangqian_a"
+        },
+        "card": {
+          "src": "data/roster-art/zhangqian-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "zhangqian_a"
+        }
+      }
+    },
+    {
+      "name": "夫差",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/fuchai-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "fuchai_a"
+        },
+        "standing": {
+          "src": "data/roster-art/fuchai-standing.webp",
+          "width": 1016,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "fuchai_a"
+        },
+        "card": {
+          "src": "data/roster-art/fuchai-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "fuchai_a"
+        }
+      }
+    },
+    {
+      "name": "勾践",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/goujian-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "goujian_a"
+        },
+        "standing": {
+          "src": "data/roster-art/goujian-standing.webp",
+          "width": 1016,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "goujian_a"
+        },
+        "card": {
+          "src": "data/roster-art/goujian-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "goujian_a"
+        }
+      }
+    },
+    {
+      "name": "白起",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/baiqi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "baiqi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/baiqi-standing.webp",
+          "width": 908,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "baiqi_a"
+        },
+        "card": {
+          "src": "data/roster-art/baiqi-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "baiqi_a"
+        }
+      }
+    },
+    {
+      "name": "狄仁杰",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/direnjie-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "direnjie_a"
+        },
+        "standing": {
+          "src": "data/roster-art/direnjie-standing.webp",
+          "width": 1016,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "direnjie_a"
+        },
+        "card": {
+          "src": "data/roster-art/direnjie-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "direnjie_a"
+        }
+      }
+    },
+    {
+      "name": "白居易",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/baijuyi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "baijuyi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/baijuyi-standing.webp",
+          "width": 988,
+          "height": 1011,
+          "layer": "初始",
+          "assetName": "baijuyi_a"
+        },
+        "card": {
+          "src": "data/roster-art/baijuyi-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "baijuyi_a"
+        }
+      }
+    },
+    {
+      "name": "司马迁",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/simaqian-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "simaqian_a"
+        },
+        "standing": {
+          "src": "data/roster-art/simaqian-standing.webp",
+          "width": 958,
+          "height": 975,
+          "layer": "初始",
+          "assetName": "simaqian_a"
+        },
+        "card": {
+          "src": "data/roster-art/simaqian-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "simaqian_a"
+        }
+      }
+    },
+    {
+      "name": "曹雪芹",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/caoxueqin-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "caoxueqin_a"
+        },
+        "standing": {
+          "src": "data/roster-art/caoxueqin-standing.webp",
+          "width": 1001,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "caoxueqin_a"
+        },
+        "card": {
+          "src": "data/roster-art/caoxueqin-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "caoxueqin_a"
+        }
+      }
+    },
+    {
+      "name": "墨翟",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/modi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "modi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/modi-standing.webp",
+          "width": 947,
+          "height": 971,
+          "layer": "初始",
+          "assetName": "modi_a"
+        },
+        "card": {
+          "src": "data/roster-art/modi-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "modi_a"
+        }
+      }
+    },
+    {
+      "name": "公输班",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/gongshuban-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "gongshuban_a"
+        },
+        "standing": {
+          "src": "data/roster-art/gongshuban-standing.webp",
+          "width": 993,
+          "height": 975,
+          "layer": "初始",
+          "assetName": "gongshuban_a"
+        },
+        "card": {
+          "src": "data/roster-art/gongshuban-card.webp",
+          "width": 252,
+          "height": 498,
+          "layer": "初始",
+          "assetName": "gongshuban_a"
+        }
+      }
+    },
+    {
+      "name": "刘秀",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/liuxiu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "liuxiu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/liuxiu-standing.webp",
+          "width": 1001,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "liuxiu_a"
+        },
+        "card": {
+          "src": "data/roster-art/liuxiu-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "liuxiu_a"
+        }
+      }
+    },
+    {
+      "name": "戚继光",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/qijiguang-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "qijiguang_a"
+        },
+        "standing": {
+          "src": "data/roster-art/qijiguang-standing.webp",
+          "width": 987,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "qijiguang_a"
+        },
+        "card": {
+          "src": "data/roster-art/qijiguang-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "qijiguang_a"
+        }
+      }
+    },
+    {
+      "name": "萧绰",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/xiaochuo-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "xiaochuo_a"
+        },
+        "standing": {
+          "src": "data/roster-art/xiaochuo-standing.webp",
+          "width": 987,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "xiaochuo_a"
+        },
+        "card": {
+          "src": "data/roster-art/xiaochuo-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "xiaochuo_a"
+        }
+      }
+    },
+    {
+      "name": "陆羽",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/luyu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "luyu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/luyu-standing.webp",
+          "width": 978,
+          "height": 983,
+          "layer": "初始",
+          "assetName": "luyu_a"
+        },
+        "card": {
+          "src": "data/roster-art/luyu-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "luyu_a"
+        }
+      }
+    },
+    {
+      "name": "徐霞客",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/xuxiake-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "xuxiake_a"
+        },
+        "standing": {
+          "src": "data/roster-art/xuxiake-standing.webp",
+          "width": 869,
+          "height": 942,
+          "layer": "初始",
+          "assetName": "xuxiake_a"
+        },
+        "card": {
+          "src": "data/roster-art/xuxiake-card.webp",
+          "width": 252,
+          "height": 466,
+          "layer": "基础",
+          "assetName": "xuxiake_a"
+        }
+      }
+    },
+    {
+      "name": "奢香",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/shexiang-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "shexiang_a"
+        },
+        "standing": {
+          "src": "data/roster-art/shexiang-standing.webp",
+          "width": 982,
+          "height": 1024,
+          "layer": "基础",
+          "assetName": "shexiang_a"
+        },
+        "card": {
+          "src": "data/roster-art/shexiang-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "shexiang_a"
+        }
+      }
+    },
+    {
+      "name": "朱棣",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/zhudi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "zhudi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/zhudi-standing.webp",
+          "width": 969,
+          "height": 1024,
+          "layer": "基础",
+          "assetName": "zhudi_a"
+        },
+        "card": {
+          "src": "data/roster-art/zhudi-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "zhudi_a"
+        }
+      }
+    },
+    {
+      "name": "李靖",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/lijing-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "lijing_a"
+        },
+        "standing": {
+          "src": "data/roster-art/lijing-standing.webp",
+          "width": 983,
+          "height": 1024,
+          "layer": "基础",
+          "assetName": "lijing_a"
+        },
+        "card": {
+          "src": "data/roster-art/lijing-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "lijing_a"
+        }
+      }
+    },
+    {
+      "name": "张居正",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/zhangjuzheng-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "zhangjuzheng_a"
+        },
+        "standing": {
+          "src": "data/roster-art/zhangjuzheng-standing.webp",
+          "width": 916,
+          "height": 1009,
+          "layer": "基础",
+          "assetName": "zhangjuzheng_a"
+        },
+        "card": {
+          "src": "data/roster-art/zhangjuzheng-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "zhangjuzheng_a"
+        }
+      }
+    },
+    {
+      "name": "蒙恬",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/mengtian-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "mengtian_a"
+        },
+        "standing": {
+          "src": "data/roster-art/mengtian-standing.webp",
+          "width": 979,
+          "height": 1024,
+          "layer": "基础",
+          "assetName": "mengtian_a"
+        },
+        "card": {
+          "src": "data/roster-art/mengtian-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "mengtian_a"
+        }
+      }
+    },
+    {
+      "name": "吴承恩",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/wuchengen-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "wuchengen_a"
+        },
+        "standing": {
+          "src": "data/roster-art/wuchengen-standing.webp",
+          "width": 987,
+          "height": 1024,
+          "layer": "基础",
+          "assetName": "wuchengen_a"
+        },
+        "card": {
+          "src": "data/roster-art/wuchengen-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "wuchengen_a"
+        }
+      }
+    },
+    {
+      "name": "邓绥",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/dengsui-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "dengsui_a"
+        },
+        "standing": {
+          "src": "data/roster-art/dengsui-standing.webp",
+          "width": 969,
+          "height": 1024,
+          "layer": "基础",
+          "assetName": "dengsui_a"
+        },
+        "card": {
+          "src": "data/roster-art/dengsui-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "dengsui_a"
+        }
+      }
+    },
+    {
+      "name": "宋慈",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/songci-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "songci_a"
+        },
+        "standing": {
+          "src": "data/roster-art/songci-standing.webp",
+          "width": 857,
+          "height": 1024,
+          "layer": "基础",
+          "assetName": "songci_a"
+        },
+        "card": {
+          "src": "data/roster-art/songci-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "songci_a"
+        }
+      }
+    },
+    {
+      "name": "姬发",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/jifa-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "jifa_a"
+        },
+        "standing": {
+          "src": "data/roster-art/jifa-standing.webp",
+          "width": 1007,
+          "height": 1024,
+          "layer": "基础",
+          "assetName": "jifa_a"
+        },
+        "card": {
+          "src": "data/roster-art/jifa-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "jifa_a"
+        }
+      }
+    },
+    {
+      "name": "商鞅",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/shangyang-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "shangyang_a"
+        },
+        "standing": {
+          "src": "data/roster-art/shangyang-standing.webp",
+          "width": 1008,
+          "height": 1024,
+          "layer": "基础",
+          "assetName": "shangyang_a"
+        },
+        "card": {
+          "src": "data/roster-art/shangyang-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "shangyang_a"
+        }
+      }
+    },
+    {
+      "name": "元宏",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/yuanhong-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "yuanhong_a"
+        },
+        "standing": {
+          "src": "data/roster-art/yuanhong-standing.webp",
+          "width": 882,
+          "height": 1024,
+          "layer": "基础",
+          "assetName": "yuanhong_a"
+        },
+        "card": {
+          "src": "data/roster-art/yuanhong-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "yuanhong_a"
+        }
+      }
+    },
+    {
+      "name": "刘禹锡",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/liuyuxi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "liuyuxi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/liuyuxi-standing.webp",
+          "width": 1007,
+          "height": 1024,
+          "layer": "基础",
+          "assetName": "liuyuxi_a"
+        },
+        "card": {
+          "src": "data/roster-art/liuyuxi-card.webp",
+          "width": 252,
+          "height": 493,
+          "layer": "基础",
+          "assetName": "liuyuxi_a"
+        }
+      }
+    },
+    {
+      "name": "诸葛亮",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/zhugeliang-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "zhugeliang_a"
+        },
+        "standing": {
+          "src": "data/roster-art/zhugeliang-standing.webp",
+          "width": 1016,
+          "height": 1024,
+          "layer": "基础",
+          "assetName": "zhugeliang_a"
+        },
+        "card": {
+          "src": "data/roster-art/zhugeliang-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "zhugeliang_a"
+        }
+      }
+    },
+    {
+      "name": "刘病已",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/liubingyi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "liubingyi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/liubingyi-standing.webp",
+          "width": 1006,
+          "height": 1024,
+          "layer": "基础",
+          "assetName": "liubingyi_a"
+        },
+        "card": {
+          "src": "data/roster-art/liubingyi-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "liubingyi_a"
+        }
+      }
+    },
+    {
+      "name": "岳飞",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/yuefei-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "yuefei_a"
+        },
+        "standing": {
+          "src": "data/roster-art/yuefei-standing.webp",
+          "width": 1010,
+          "height": 1001,
+          "layer": "基础",
+          "assetName": "yuefei_a"
+        },
+        "card": {
+          "src": "data/roster-art/yuefei-card.webp",
+          "width": 252,
+          "height": 477,
+          "layer": "基础",
+          "assetName": "yuefei_a"
+        }
+      }
+    },
+    {
+      "name": "张择端",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/zhangzeduan-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "zhangzeduan_a"
+        },
+        "standing": {
+          "src": "data/roster-art/zhangzeduan-standing.webp",
+          "width": 1013,
+          "height": 1003,
+          "layer": "基础",
+          "assetName": "zhangzeduan_a"
+        },
+        "card": {
+          "src": "data/roster-art/zhangzeduan-card.webp",
+          "width": 252,
+          "height": 502,
+          "layer": "基础",
+          "assetName": "zhangzeduan_a"
+        }
+      }
+    },
+    {
+      "name": "柴荣",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/chairong-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "chairong_a"
+        },
+        "standing": {
+          "src": "data/roster-art/chairong-standing.webp",
+          "width": 1013,
+          "height": 1008,
+          "layer": "基础",
+          "assetName": "chairong_a"
+        },
+        "card": {
+          "src": "data/roster-art/chairong-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "chairong_a"
+        }
+      }
+    },
+    {
+      "name": "苏秦",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/suqin-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "suqin_a"
+        },
+        "standing": {
+          "src": "data/roster-art/suqin-standing.webp",
+          "width": 996,
+          "height": 1024,
+          "layer": "基础",
+          "assetName": "suqin_a"
+        },
+        "card": {
+          "src": "data/roster-art/suqin-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "suqin_a"
+        }
+      }
+    },
+    {
+      "name": "张仪",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/zhangyi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "zhangyi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/zhangyi-standing.webp",
+          "width": 995,
+          "height": 993,
+          "layer": "基础",
+          "assetName": "zhangyi_a"
+        },
+        "card": {
+          "src": "data/roster-art/zhangyi-card.webp",
+          "width": 252,
+          "height": 507,
+          "layer": "基础",
+          "assetName": "zhangyi_a"
+        }
+      }
+    },
+    {
+      "name": "宣太后",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/xuantaihou-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "xuantaihou_a"
+        },
+        "standing": {
+          "src": "data/roster-art/xuantaihou-standing.webp",
+          "width": 996,
+          "height": 1024,
+          "layer": "基础",
+          "assetName": "xuantaihou_a"
+        },
+        "card": {
+          "src": "data/roster-art/xuantaihou-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "xuantaihou_a"
+        }
+      }
+    },
+    {
+      "name": "孙权",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/sunquan-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "姓氏头像",
+          "assetName": "孙"
+        }
+      }
+    },
+    {
+      "name": "谢安",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/xiean-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "姓氏头像",
+          "assetName": "谢"
+        }
+      }
+    },
+    {
+      "name": "楚庄王",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/chuzhuangwang-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "姓氏头像",
+          "assetName": "芈"
+        }
+      }
+    },
+    {
+      "name": "柳宗元",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/liuzongyuan-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "姓氏头像",
+          "assetName": "柳"
+        }
+      }
+    },
+    {
+      "name": "卫子夫",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/weizifu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "weizifu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/weizifu-standing.webp",
+          "width": 842,
+          "height": 913,
+          "layer": "初始",
+          "assetName": "weizifu_a"
+        },
+        "card": {
+          "src": "data/roster-art/weizifu-card.webp",
+          "width": 252,
+          "height": 483,
+          "layer": "初始",
+          "assetName": "weizifu_a"
+        }
+      }
+    },
+    {
+      "name": "虞姬",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/yuji-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "yuji_a"
+        },
+        "standing": {
+          "src": "data/roster-art/yuji-standing.webp",
+          "width": 969,
+          "height": 1020,
+          "layer": "初始",
+          "assetName": "yuji_a"
+        },
+        "card": {
+          "src": "data/roster-art/yuji-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "yuji_a"
+        }
+      }
+    },
+    {
+      "name": "小乔",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/xiaoqiao-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "xiaoqiao_a"
+        },
+        "standing": {
+          "src": "data/roster-art/xiaoqiao-standing.webp",
+          "width": 1016,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "xiaoqiao_a"
+        },
+        "card": {
+          "src": "data/roster-art/xiaoqiao-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "xiaoqiao_a"
+        }
+      }
+    },
+    {
+      "name": "刘邦",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/liubang-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "liubang_a"
+        },
+        "standing": {
+          "src": "data/roster-art/liubang-standing.webp",
+          "width": 1016,
+          "height": 970,
+          "layer": "初始",
+          "assetName": "liubang_a"
+        },
+        "card": {
+          "src": "data/roster-art/liubang-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "liubang_a"
+        }
+      }
+    },
+    {
+      "name": "吕雉",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/lvzhi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "lvzhi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/lvzhi-standing.webp",
+          "width": 818,
+          "height": 903,
+          "layer": "初始",
+          "assetName": "lvzhi_a"
+        },
+        "card": {
+          "src": "data/roster-art/lvzhi-card.webp",
+          "width": 252,
+          "height": 462,
+          "layer": "基础",
+          "assetName": "lvzhi_a"
+        }
+      }
+    },
+    {
+      "name": "大乔",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/daqiao-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "daqiao_a"
+        },
+        "standing": {
+          "src": "data/roster-art/daqiao-standing.webp",
+          "width": 989,
+          "height": 994,
+          "layer": "初始",
+          "assetName": "daqiao_a"
+        },
+        "card": {
+          "src": "data/roster-art/daqiao-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "daqiao_a"
+        }
+      }
+    },
+    {
+      "name": "霍去病",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/huoqubing-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "huoqubing_a"
+        },
+        "standing": {
+          "src": "data/roster-art/huoqubing-standing.webp",
+          "width": 1016,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "huoqubing_a"
+        },
+        "card": {
+          "src": "data/roster-art/huoqubing-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "huoqubing_a"
+        }
+      }
+    },
+    {
+      "name": "莫邪",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/moye-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "moye_a"
+        },
+        "standing": {
+          "src": "data/roster-art/moye-standing.webp",
+          "width": 1016,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "moye_a"
+        },
+        "card": {
+          "src": "data/roster-art/moye-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "moye_a"
+        }
+      }
+    },
+    {
+      "name": "王羲之",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/wangxizhi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "wangxizhi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/wangxizhi-standing.webp",
+          "width": 866,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "wangxizhi_a"
+        },
+        "card": {
+          "src": "data/roster-art/wangxizhi-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "wangxizhi_a"
+        }
+      }
+    },
+    {
+      "name": "晏几道",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/yanjidao-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "yanjidao_a"
+        },
+        "standing": {
+          "src": "data/roster-art/yanjidao-standing.webp",
+          "width": 801,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "yanjidao_a"
+        },
+        "card": {
+          "src": "data/roster-art/yanjidao-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "yanjidao_a"
+        }
+      }
+    },
+    {
+      "name": "苏轼",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/sushi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "sushi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/sushi-standing.webp",
+          "width": 792,
+          "height": 972,
+          "layer": "初始",
+          "assetName": "sushi_a"
+        },
+        "card": {
+          "src": "data/roster-art/sushi-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "sushi_a"
+        }
+      }
+    },
+    {
+      "name": "太平公主",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/taipinggongzhu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "taipinggongzhu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/taipinggongzhu-standing.webp",
+          "width": 1016,
+          "height": 1009,
+          "layer": "初始",
+          "assetName": "taipinggongzhu_a"
+        },
+        "card": {
+          "src": "data/roster-art/taipinggongzhu-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "taipinggongzhu_a"
+        }
+      }
+    },
+    {
+      "name": "李隆基",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/lilongji-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "lilongji_a"
+        },
+        "standing": {
+          "src": "data/roster-art/lilongji-standing.webp",
+          "width": 923,
+          "height": 938,
+          "layer": "初始",
+          "assetName": "lilongji_a"
+        },
+        "card": {
+          "src": "data/roster-art/lilongji-card.webp",
+          "width": 252,
+          "height": 484,
+          "layer": "初始",
+          "assetName": "lilongji_a"
+        }
+      }
+    },
+    {
+      "name": "鱼玄机",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/yuxuanji-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "yuxuanji_a"
+        },
+        "standing": {
+          "src": "data/roster-art/yuxuanji-standing.webp",
+          "width": 1003,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "yuxuanji_a"
+        },
+        "card": {
+          "src": "data/roster-art/yuxuanji-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "yuxuanji_a"
+        }
+      }
+    },
+    {
+      "name": "杜甫",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/dufu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "dufu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/dufu-standing.webp",
+          "width": 995,
+          "height": 930,
+          "layer": "初始",
+          "assetName": "dufu_a"
+        },
+        "card": {
+          "src": "data/roster-art/dufu-card.webp",
+          "width": 252,
+          "height": 487,
+          "layer": "初始",
+          "assetName": "dufu_a"
+        }
+      }
+    },
+    {
+      "name": "上官婉儿",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/shangguanwaner-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "shangguanwaner_a"
+        },
+        "standing": {
+          "src": "data/roster-art/shangguanwaner-standing.webp",
+          "width": 998,
+          "height": 995,
+          "layer": "初始",
+          "assetName": "shangguanwaner_a"
+        },
+        "card": {
+          "src": "data/roster-art/shangguanwaner-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "shangguanwaner_a"
+        }
+      }
+    },
+    {
+      "name": "高渐离",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/gaojianli-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "gaojianli_a"
+        },
+        "standing": {
+          "src": "data/roster-art/gaojianli-standing.webp",
+          "width": 966,
+          "height": 973,
+          "layer": "初始",
+          "assetName": "gaojianli_a"
+        },
+        "card": {
+          "src": "data/roster-art/gaojianli-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "gaojianli_a"
+        }
+      }
+    },
+    {
+      "name": "荆轲",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/jingke-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "jingke_a"
+        },
+        "standing": {
+          "src": "data/roster-art/jingke-standing.webp",
+          "width": 889,
+          "height": 925,
+          "layer": "初始",
+          "assetName": "jingke_a"
+        },
+        "card": {
+          "src": "data/roster-art/jingke-card.webp",
+          "width": 252,
+          "height": 475,
+          "layer": "初始",
+          "assetName": "jingke_a"
+        }
+      }
+    },
+    {
+      "name": "范蠡",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/fanli-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "fanli_a"
+        },
+        "standing": {
+          "src": "data/roster-art/fanli-standing.webp",
+          "width": 953,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "fanli_a"
+        },
+        "card": {
+          "src": "data/roster-art/fanli-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "fanli_a"
+        }
+      }
+    },
+    {
+      "name": "嵇康",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/jikang-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "jikang_a"
+        },
+        "standing": {
+          "src": "data/roster-art/jikang-standing.webp",
+          "width": 857,
+          "height": 1004,
+          "layer": "初始",
+          "assetName": "jikang_a"
+        },
+        "card": {
+          "src": "data/roster-art/jikang-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "jikang_a"
+        }
+      }
+    },
+    {
+      "name": "曹丕",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/caopi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "caopi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/caopi-standing.webp",
+          "width": 1016,
+          "height": 957,
+          "layer": "初始",
+          "assetName": "caopi_a"
+        },
+        "card": {
+          "src": "data/roster-art/caopi-card.webp",
+          "width": 252,
+          "height": 481,
+          "layer": "基础",
+          "assetName": "caopi_a"
+        }
+      }
+    },
+    {
+      "name": "甄姬",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/zhenfu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "zhenfu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/zhenfu-standing.webp",
+          "width": 860,
+          "height": 983,
+          "layer": "初始",
+          "assetName": "zhenfu_a"
+        },
+        "card": {
+          "src": "data/roster-art/zhenfu-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "zhenfu_a"
+        }
+      }
+    },
+    {
+      "name": "阮籍",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/ruanji-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "ruanji_a"
+        },
+        "standing": {
+          "src": "data/roster-art/ruanji-standing.webp",
+          "width": 821,
+          "height": 907,
+          "layer": "初始",
+          "assetName": "ruanji_a"
+        },
+        "card": {
+          "src": "data/roster-art/ruanji-card.webp",
+          "width": 252,
+          "height": 466,
+          "layer": "初始",
+          "assetName": "ruanji_a"
+        }
+      }
+    },
+    {
+      "name": "公孙大娘",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/gongsundaniang-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "gongsundaniang_a"
+        },
+        "standing": {
+          "src": "data/roster-art/gongsundaniang-standing.webp",
+          "width": 987,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "gongsundaniang_a"
+        },
+        "card": {
+          "src": "data/roster-art/gongsundaniang-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "gongsundaniang_a"
+        }
+      }
+    },
+    {
+      "name": "王贞仪",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/wangzhenyi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "wangzhenyi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/wangzhenyi-standing.webp",
+          "width": 1014,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "wangzhenyi_a"
+        },
+        "card": {
+          "src": "data/roster-art/wangzhenyi-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "wangzhenyi_a"
+        }
+      }
+    },
+    {
+      "name": "谢道韫",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/xiedaoyun-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "xiedaoyun_a"
+        },
+        "standing": {
+          "src": "data/roster-art/xiedaoyun-standing.webp",
+          "width": 1015,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "xiedaoyun_a"
+        },
+        "card": {
+          "src": "data/roster-art/xiedaoyun-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "xiedaoyun_a"
+        }
+      }
+    },
+    {
+      "name": "赵孟頫",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/zhaomengfu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "zhaomengfu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/zhaomengfu-standing.webp",
+          "width": 1016,
+          "height": 1020,
+          "layer": "初始",
+          "assetName": "zhaomengfu_a"
+        },
+        "card": {
+          "src": "data/roster-art/zhaomengfu-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "zhaomengfu_a"
+        }
+      }
+    },
+    {
+      "name": "李师师",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/lishishi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "lishishi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/lishishi-standing.webp",
+          "width": 1016,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "lishishi_a"
+        },
+        "card": {
+          "src": "data/roster-art/lishishi-card.webp",
+          "width": 252,
+          "height": 497,
+          "layer": "初始",
+          "assetName": "lishishi_a"
+        }
+      }
+    },
+    {
+      "name": "管道昇",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/guandaosheng-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "guandaosheng_a"
+        },
+        "standing": {
+          "src": "data/roster-art/guandaosheng-standing.webp",
+          "width": 1009,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "guandaosheng_a"
+        },
+        "card": {
+          "src": "data/roster-art/guandaosheng-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "guandaosheng_a"
+        }
+      }
+    },
+    {
+      "name": "冯梦龙",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/fengmenglong-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "fengmenglong_a"
+        },
+        "standing": {
+          "src": "data/roster-art/fengmenglong-standing.webp",
+          "width": 993,
+          "height": 965,
+          "layer": "初始",
+          "assetName": "fengmenglong_a"
+        },
+        "card": {
+          "src": "data/roster-art/fengmenglong-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "fengmenglong_a"
+        }
+      }
+    },
+    {
+      "name": "蒲松龄",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/pusongling-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "pusongling_a"
+        },
+        "standing": {
+          "src": "data/roster-art/pusongling-standing.webp",
+          "width": 1010,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "pusongling_a"
+        },
+        "card": {
+          "src": "data/roster-art/pusongling-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "pusongling_a"
+        }
+      }
+    },
+    {
+      "name": "马皇后",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/mahuanghou-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "mahuanghou_a"
+        },
+        "standing": {
+          "src": "data/roster-art/mahuanghou-standing.webp",
+          "width": 1001,
+          "height": 987,
+          "layer": "初始",
+          "assetName": "mahuanghou_a"
+        },
+        "card": {
+          "src": "data/roster-art/mahuanghou-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "mahuanghou_a"
+        }
+      }
+    },
+    {
+      "name": "解忧公主",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/jieyougongzhu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "jieyougongzhu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/jieyougongzhu-standing.webp",
+          "width": 919,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "jieyougongzhu_a"
+        },
+        "card": {
+          "src": "data/roster-art/jieyougongzhu-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "jieyougongzhu_a"
+        }
+      }
+    },
+    {
+      "name": "伍子胥",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/wuzixu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "wuzixu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/wuzixu-standing.webp",
+          "width": 1016,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "wuzixu_a"
+        },
+        "card": {
+          "src": "data/roster-art/wuzixu-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "wuzixu_a"
+        }
+      }
+    },
+    {
+      "name": "薛涛",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/xuetao-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "xuetao_a"
+        },
+        "standing": {
+          "src": "data/roster-art/xuetao-standing.webp",
+          "width": 1016,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "xuetao_a"
+        },
+        "card": {
+          "src": "data/roster-art/xuetao-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "xuetao_a"
+        }
+      }
+    },
+    {
+      "name": "元稹",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/yuanzhen-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "yuanzhen_a"
+        },
+        "standing": {
+          "src": "data/roster-art/yuanzhen-standing.webp",
+          "width": 990,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "yuanzhen_a"
+        },
+        "card": {
+          "src": "data/roster-art/yuanzhen-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "yuanzhen_a"
+        }
+      }
+    },
+    {
+      "name": "王实甫",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/wangshifu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "wangshifu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/wangshifu-standing.webp",
+          "width": 1005,
+          "height": 1017,
+          "layer": "初始",
+          "assetName": "wangshifu_a"
+        },
+        "card": {
+          "src": "data/roster-art/wangshifu-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "wangshifu_a"
+        }
+      }
+    },
+    {
+      "name": "班昭",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/banzhao-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "banzhao_a"
+        },
+        "standing": {
+          "src": "data/roster-art/banzhao-standing.webp",
+          "width": 981,
+          "height": 1000,
+          "layer": "初始",
+          "assetName": "banzhao_a"
+        },
+        "card": {
+          "src": "data/roster-art/banzhao-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "banzhao_a"
+        }
+      }
+    },
+    {
+      "name": "窦猗房",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/douyifang-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "douyifang_a"
+        },
+        "standing": {
+          "src": "data/roster-art/douyifang-standing.webp",
+          "width": 1001,
+          "height": 1020,
+          "layer": "初始",
+          "assetName": "douyifang_a"
+        },
+        "card": {
+          "src": "data/roster-art/douyifang-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "douyifang_a"
+        }
+      }
+    },
+    {
+      "name": "阴丽华",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/yinlihua-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "yinlihua_a"
+        },
+        "standing": {
+          "src": "data/roster-art/yinlihua-standing.webp",
+          "width": 1005,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "yinlihua_a"
+        },
+        "card": {
+          "src": "data/roster-art/yinlihua-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "基础",
+          "assetName": "yinlihua_a"
+        }
+      }
+    },
+    {
+      "name": "毛延寿",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/maoyanshou-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "maoyanshou_a"
+        },
+        "standing": {
+          "src": "data/roster-art/maoyanshou-standing.webp",
+          "width": 1016,
+          "height": 1014,
+          "layer": "初始",
+          "assetName": "maoyanshou_a"
+        },
+        "card": {
+          "src": "data/roster-art/maoyanshou-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "maoyanshou_a"
+        }
+      }
+    },
+    {
+      "name": "巴清",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/baqing-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "baqing_a"
+        },
+        "standing": {
+          "src": "data/roster-art/baqing-standing.webp",
+          "width": 819,
+          "height": 991,
+          "layer": "初始",
+          "assetName": "baqing_a"
+        },
+        "card": {
+          "src": "data/roster-art/baqing-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "baqing_a"
+        }
+      }
+    },
+    {
+      "name": "许负",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/xufu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "xufu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/xufu-standing.webp",
+          "width": 1016,
+          "height": 1008,
+          "layer": "初始",
+          "assetName": "xufu_a"
+        },
+        "card": {
+          "src": "data/roster-art/xufu-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "xufu_a"
+        }
+      }
+    },
+    {
+      "name": "潘安",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/panan-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "panan_a"
+        },
+        "standing": {
+          "src": "data/roster-art/panan-standing.webp",
+          "width": 840,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "panan_a"
+        },
+        "card": {
+          "src": "data/roster-art/panan-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "panan_a"
+        }
+      }
+    },
+    {
+      "name": "杨容姬",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/yangrongji-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "yangrongji_a"
+        },
+        "standing": {
+          "src": "data/roster-art/yangrongji-standing.webp",
+          "width": 989,
+          "height": 933,
+          "layer": "初始",
+          "assetName": "yangrongji_a"
+        },
+        "card": {
+          "src": "data/roster-art/yangrongji-card.webp",
+          "width": 252,
+          "height": 481,
+          "layer": "初始",
+          "assetName": "yangrongji_a"
+        }
+      }
+    },
+    {
+      "name": "绿珠",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/lvzhu-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "lvzhu_a"
+        },
+        "standing": {
+          "src": "data/roster-art/lvzhu-standing.webp",
+          "width": 889,
+          "height": 954,
+          "layer": "初始",
+          "assetName": "lvzhu_a"
+        },
+        "card": {
+          "src": "data/roster-art/lvzhu-card.webp",
+          "width": 252,
+          "height": 479,
+          "layer": "初始",
+          "assetName": "lvzhu_a"
+        }
+      }
+    },
+    {
+      "name": "石崇",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/shichong-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "shichong_a"
+        },
+        "standing": {
+          "src": "data/roster-art/shichong-standing.webp",
+          "width": 1016,
+          "height": 982,
+          "layer": "初始",
+          "assetName": "shichong_a"
+        },
+        "card": {
+          "src": "data/roster-art/shichong-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "shichong_a"
+        }
+      }
+    },
+    {
+      "name": "柳如是",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/liurushi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "liurushi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/liurushi-standing.webp",
+          "width": 1014,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "liurushi_a"
+        },
+        "card": {
+          "src": "data/roster-art/liurushi-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "liurushi_a"
+        }
+      }
+    },
+    {
+      "name": "佛印",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/foyin-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "foyin_a"
+        },
+        "standing": {
+          "src": "data/roster-art/foyin-standing.webp",
+          "width": 970,
+          "height": 1013,
+          "layer": "初始",
+          "assetName": "foyin_a"
+        },
+        "card": {
+          "src": "data/roster-art/foyin-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "foyin_a"
+        }
+      }
+    },
+    {
+      "name": "狄青",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/diqing-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "diqing_a"
+        },
+        "standing": {
+          "src": "data/roster-art/diqing-standing.webp",
+          "width": 1016,
+          "height": 951,
+          "layer": "初始",
+          "assetName": "diqing_a"
+        },
+        "card": {
+          "src": "data/roster-art/diqing-card.webp",
+          "width": 252,
+          "height": 490,
+          "layer": "初始",
+          "assetName": "diqing_a"
+        }
+      }
+    },
+    {
+      "name": "魏征",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/weizheng-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "weizheng_a"
+        },
+        "standing": {
+          "src": "data/roster-art/weizheng-standing.webp",
+          "width": 839,
+          "height": 950,
+          "layer": "初始",
+          "assetName": "weizheng_a"
+        },
+        "card": {
+          "src": "data/roster-art/weizheng-card.webp",
+          "width": 252,
+          "height": 496,
+          "layer": "初始",
+          "assetName": "weizheng_a"
+        }
+      }
+    },
+    {
+      "name": "李秀宁",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/lixiuning-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "lixiuning_a"
+        },
+        "standing": {
+          "src": "data/roster-art/lixiuning-standing.webp",
+          "width": 1016,
+          "height": 967,
+          "layer": "初始",
+          "assetName": "lixiuning_a"
+        },
+        "card": {
+          "src": "data/roster-art/lixiuning-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "lixiuning_a"
+        }
+      }
+    },
+    {
+      "name": "红拂女",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/hongfunv-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "hongfunv_a"
+        },
+        "standing": {
+          "src": "data/roster-art/hongfunv-standing.webp",
+          "width": 971,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "hongfunv_a"
+        },
+        "card": {
+          "src": "data/roster-art/hongfunv-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "hongfunv_a"
+        }
+      }
+    },
+    {
+      "name": "袁天罡",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/yuantiangang-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "yuantiangang_a"
+        },
+        "standing": {
+          "src": "data/roster-art/yuantiangang-standing.webp",
+          "width": 1016,
+          "height": 987,
+          "layer": "初始",
+          "assetName": "yuantiangang_a"
+        },
+        "card": {
+          "src": "data/roster-art/yuantiangang-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "yuantiangang_a"
+        }
+      }
+    },
+    {
+      "name": "李淳风",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/lichunfeng-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "初始",
+          "assetName": "lichunfeng_a"
+        },
+        "standing": {
+          "src": "data/roster-art/lichunfeng-standing.webp",
+          "width": 828,
+          "height": 1001,
+          "layer": "初始",
+          "assetName": "lichunfeng_a"
+        },
+        "card": {
+          "src": "data/roster-art/lichunfeng-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "lichunfeng_a"
+        }
+      }
+    },
+    {
+      "name": "孙思邈",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/sunsimiao-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "sunsimiao_a"
+        },
+        "standing": {
+          "src": "data/roster-art/sunsimiao-standing.webp",
+          "width": 1016,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "sunsimiao_a"
+        },
+        "card": {
+          "src": "data/roster-art/sunsimiao-card.webp",
+          "width": 252,
+          "height": 499,
+          "layer": "初始",
+          "assetName": "sunsimiao_a"
+        }
+      }
+    },
+    {
+      "name": "干将",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/ganjiang-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "ganjiang_a"
+        },
+        "standing": {
+          "src": "data/roster-art/ganjiang-standing.webp",
+          "width": 1016,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "ganjiang_a"
+        },
+        "card": {
+          "src": "data/roster-art/ganjiang-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "ganjiang_a"
+        }
+      }
+    },
+    {
+      "name": "大周后",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/dazhouhou-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "dazhouhou_a"
+        },
+        "standing": {
+          "src": "data/roster-art/dazhouhou-standing.webp",
+          "width": 1016,
+          "height": 1024,
+          "layer": "初始",
+          "assetName": "dazhouhou_a"
+        },
+        "card": {
+          "src": "data/roster-art/dazhouhou-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "dazhouhou_a"
+        }
+      }
+    },
+    {
+      "name": "纸思",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/zhisi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "zhisi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/zhisi-standing.webp",
+          "width": 1015,
+          "height": 817,
+          "layer": "基础",
+          "assetName": "zhisi_a"
+        },
+        "card": {
+          "src": "data/roster-art/zhisi-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "zhisi_a"
+        }
+      }
+    },
+    {
+      "name": "妹至",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/meizhi-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "meizhi_a"
+        },
+        "standing": {
+          "src": "data/roster-art/meizhi-standing.webp",
+          "width": 756,
+          "height": 610,
+          "layer": "基础",
+          "assetName": "meizhi_a"
+        },
+        "card": {
+          "src": "data/roster-art/meizhi-card.webp",
+          "width": 227,
+          "height": 357,
+          "layer": "初始",
+          "assetName": "meizhi_a"
+        }
+      }
+    },
+    {
+      "name": "砚魂",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/yanhun-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "yanhun_a"
+        },
+        "standing": {
+          "src": "data/roster-art/yanhun-standing.webp",
+          "width": 995,
+          "height": 932,
+          "layer": "基础",
+          "assetName": "yanhun_a"
+        },
+        "card": {
+          "src": "data/roster-art/yanhun-card.webp",
+          "width": 252,
+          "height": 483,
+          "layer": "初始",
+          "assetName": "yanhun_a"
+        }
+      }
+    },
+    {
+      "name": "墨痕",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/mohen-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "mohen_a"
+        },
+        "standing": {
+          "src": "data/roster-art/mohen-standing.webp",
+          "width": 931,
+          "height": 1021,
+          "layer": "基础",
+          "assetName": "mohen_a"
+        },
+        "card": {
+          "src": "data/roster-art/mohen-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "mohen_a"
+        }
+      }
+    },
+    {
+      "name": "笔才",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/bicai-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "bicai_a"
+        },
+        "standing": {
+          "src": "data/roster-art/bicai-standing.webp",
+          "width": 1014,
+          "height": 1024,
+          "layer": "基础",
+          "assetName": "bicai_a"
+        },
+        "card": {
+          "src": "data/roster-art/bicai-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "bicai_a"
+        }
+      }
+    },
+    {
+      "name": "鲶滚滚",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/niangungun-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "niangungun_a"
+        },
+        "standing": {
+          "src": "data/roster-art/niangungun-standing.webp",
+          "width": 789,
+          "height": 776,
+          "layer": "基础",
+          "assetName": "niangungun_a"
+        },
+        "card": {
+          "src": "data/roster-art/niangungun-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "niangungun_a"
+        }
+      }
+    },
+    {
+      "name": "招财灵",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/yuanbaoguai-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "yuanbaoguai_a"
+        },
+        "standing": {
+          "src": "data/roster-art/yuanbaoguai-standing.webp",
+          "width": 1007,
+          "height": 1024,
+          "layer": "基础",
+          "assetName": "yuanbaoguai_a"
+        },
+        "card": {
+          "src": "data/roster-art/yuanbaoguai-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "yuanbaoguai_a"
+        }
+      }
+    },
+    {
+      "name": "守财灵",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/baoxiang-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "baoxiang_a"
+        },
+        "standing": {
+          "src": "data/roster-art/baoxiang-standing.webp",
+          "width": 998,
+          "height": 551,
+          "layer": "基础",
+          "assetName": "baoxiang_a"
+        },
+        "card": {
+          "src": "data/roster-art/baoxiang-card.webp",
+          "width": 252,
+          "height": 508,
+          "layer": "初始",
+          "assetName": "baoxiang_a"
+        }
+      }
+    },
+    {
+      "name": "因因",
+      "images": {
+        "avatar": {
+          "src": "data/roster-art/chunjieyinyin-avatar.webp",
+          "width": 116,
+          "height": 116,
+          "layer": "基础",
+          "assetName": "chunjieyinyin_a"
+        },
+        "standing": {
+          "src": "data/roster-art/chunjieyinyin-standing.webp",
+          "width": 718,
+          "height": 652,
+          "layer": "基础",
+          "assetName": "chunjieyinyin_a"
+        },
+        "card": {
+          "src": "data/roster-art/chunjieyinyin-card.webp",
+          "width": 252,
+          "height": 478,
+          "layer": "基础",
+          "assetName": "chunjieyinyin_a"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.taste-skill/
+.tools/
+debug.log
+.taptap-official.html
+.wiki-page.html
+__pycache__/
+data/extraction/
+data/research/
+*.pages.zip
+dist-pages-*.zip
+dist-pages.zip

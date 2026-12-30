@@ -1,0 +1,10 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+const path=new URL('gear.json',import.meta.url);const d=JSON.parse(readFileSync(path,'utf8').replace(/^\uFEFF/,''));
+Object.assign(d.parts['冠'],{baoxu:['生命','生命加成','暴击抵抗'],youxuFixed:['生命','生命加成'],youxuRandom:['暴击抵抗','效果抵抗','生命加成','防御加成']});
+Object.assign(d.parts['衣'],{baoxu:['防御','防御加成','效果抵抗'],youxuFixed:['防御','防御加成'],youxuRandom:['暴击抵抗','效果抵抗','生命加成','防御加成']});
+Object.assign(d.parts['靴'],{baoxu:['敏捷','防御','暴击伤害'],youxuFixed:['敏捷','防御'],youxuRandom:['暴击伤害','攻击加成','生命']});
+Object.assign(d.parts['饰'],{baoxu:['攻击','生命','暴击强度'],youxuFixed:['攻击','生命'],youxuRandom:['暴击强度','攻击加成','防御','效果命中']});
+Object.assign(d.parts['佩'],{baoxu:['攻击','攻击加成','效果命中'],youxuFixed:['攻击','攻击加成'],youxuRandom:['暴击强度','暴击伤害','效果命中','防御加成']});
+for(const x of Object.values(d.parts))delete x.third;
+d.sources.official='https://dream.163.com/';d.sources.userScreenshot='用户在所引用对话中提供的幽墟主灵韵图';d.notes=['宝墟主灵韵三条固定词条与幽墟主灵韵属性池来自图集和用户截图','辅灵韵按 2021 年 BWIKI 历史池整理，现行刷新池仍待游戏内确认','自选模式和具体掉落档位可能影响幽墟第三条是否随机'] ;
+writeFileSync(path,JSON.stringify(d,null,2)+'\n');

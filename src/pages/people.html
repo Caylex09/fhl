@@ -1,0 +1,44 @@
+    <header class="page-title"><h1>名士图鉴</h1><p>搜索名士，预览头像、卡面和立绘。</p></header>
+    <section class="panel directory" aria-label="名士名录">
+      <div class="panel-header">
+        <h2>名士名录 <span class="collection-count" id="people-total"></span></h2>
+      </div>
+      <div class="people-filters" id="people-filters">
+        <div class="people-filter-bar">
+          <label class="search"><span class="sr-only">搜索姓名或别名</span><span class="icon" data-icon="search" aria-hidden="true"></span><input id="people-search" type="search" placeholder="搜索姓名或别名"></label>
+          <select id="rank-filter" aria-label="品级"><option value="">全部品级</option><option>天</option><option>地</option><option>玄</option><option>黄</option></select>
+          <button type="button" class="button" id="asset-filter-toggle" aria-expanded="false" aria-controls="asset-filters"><span class="icon" data-icon="filter" aria-hidden="true"></span>素材筛选<span class="icon asset-filter-chevron" data-icon="down" aria-hidden="true"></span></button>
+        </div>
+        <div class="asset-filters" id="asset-filters" hidden>
+          <fieldset>
+            <legend>头像</legend>
+            <div class="asset-options">
+              <label><input type="radio" name="avatar" value="with">有</label>
+              <label><input type="radio" name="avatar" value="without">无</label>
+              <label><input type="radio" name="avatar" value="any" checked>任意</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>卡面</legend>
+            <div class="asset-options">
+              <label><input type="radio" name="card" value="with">有</label>
+              <label><input type="radio" name="card" value="without">无</label>
+              <label><input type="radio" name="card" value="any" checked>任意</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>立绘</legend>
+            <div class="asset-options">
+              <label><input type="radio" name="standing" value="with">有</label>
+              <label><input type="radio" name="standing" value="without">无</label>
+              <label><input type="radio" name="standing" value="any" checked>任意</label>
+            </div>
+          </fieldset>
+          <div class="asset-filter-actions"><button type="button" class="link-button" id="asset-filter-reset">恢复默认</button></div>
+        </div>
+      </div>
+      <div class="results"><span id="people-count" role="status"></span><span id="asset-filter-summary"></span></div>
+      <div id="people-list" class="people-grid"></div>
+      <noscript><p class="empty">请启用 JavaScript 浏览图鉴。</p></noscript>
+    </section>
+    <dialog id="gallery" class="gallery-dialog" aria-labelledby="gallery-title"><header class="dialog-header"><h2 id="gallery-title"></h2><button class="icon-button" type="button" data-dismiss aria-label="关闭"><span class="icon" data-icon="close" aria-hidden="true"></span></button></header><div class="gallery-body" id="gallery-body"></div></dialog>

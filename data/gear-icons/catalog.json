@@ -1,0 +1,2401 @@
+{
+  "sets": {
+    "宝墟": [
+      "惊鸣",
+      "长振",
+      "茂和",
+      "正音",
+      "驭衡",
+      "物华",
+      "栖云",
+      "市隐",
+      "文曲",
+      "踏破",
+      "德盛",
+      "捭阖",
+      "流光",
+      "灼华",
+      "姑射"
+    ],
+    "幽墟": [
+      "承佑",
+      "端华",
+      "离火",
+      "沧浪",
+      "归云",
+      "飞花",
+      "风荷",
+      "团棉",
+      "乾天",
+      "坤地"
+    ]
+  },
+  "icons": [
+    {
+      "assetName": "188000",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 23,
+      "group": "宝墟",
+      "name": "惊鸣",
+      "kind": "套装",
+      "file": "套装图标/惊鸣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "2886f3812611d7c07ab42a09b5328e29bf026a7323ab78a919a86cf59a4b0bdf"
+    },
+    {
+      "assetName": "186001",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 35,
+      "group": "宝墟",
+      "name": "惊鸣",
+      "kind": "冠",
+      "file": "部位图标/惊鸣/惊鸣·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "ae1bdd7dc41b79142ac06bb114a57482a8f8a8a734fd8ba9c6878afaba15fdae"
+    },
+    {
+      "assetName": "186002",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 32,
+      "group": "宝墟",
+      "name": "惊鸣",
+      "kind": "衣",
+      "file": "部位图标/惊鸣/惊鸣·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "cc1e4ece424383cc70092e55997867881a9c6c14f0d8c9c98e6f5ae2a88c83dd"
+    },
+    {
+      "assetName": "186003",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 28,
+      "group": "宝墟",
+      "name": "惊鸣",
+      "kind": "靴",
+      "file": "部位图标/惊鸣/惊鸣·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "22864844704173aa684e9138489c72c2cbd4e27381aef9d73ac6b636992f98d3"
+    },
+    {
+      "assetName": "186004",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 43,
+      "group": "宝墟",
+      "name": "惊鸣",
+      "kind": "饰",
+      "file": "部位图标/惊鸣/惊鸣·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "628b458d70ac9baf3dfd789fce46dca17bbea0a285c69d9def634d263fc02ce0"
+    },
+    {
+      "assetName": "186005",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 39,
+      "group": "宝墟",
+      "name": "惊鸣",
+      "kind": "佩",
+      "file": "部位图标/惊鸣/惊鸣·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "c409f82b84ae137ae2ce25d173c365798235adda06ec8c9fdbf952362442f001"
+    },
+    {
+      "assetName": "188010",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 26,
+      "group": "宝墟",
+      "name": "长振",
+      "kind": "套装",
+      "file": "套装图标/长振.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "a31cb81278da6d7b719a7b3db6a4a6f1d4bf9bc8952fb6a735126a89b3d61db2"
+    },
+    {
+      "assetName": "186101",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 30,
+      "group": "宝墟",
+      "name": "长振",
+      "kind": "冠",
+      "file": "部位图标/长振/长振·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "5380c503d1d7de130572a538f3f47848bcd9d9af393179a8ec5c2ef6a10910f1"
+    },
+    {
+      "assetName": "186102",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 22,
+      "group": "宝墟",
+      "name": "长振",
+      "kind": "衣",
+      "file": "部位图标/长振/长振·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "9b77b8e5bb5a8206f645b112c8d15547658fd0672994cae596c4f98367fc8641"
+    },
+    {
+      "assetName": "186103",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 29,
+      "group": "宝墟",
+      "name": "长振",
+      "kind": "靴",
+      "file": "部位图标/长振/长振·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "6ba2fe564973c9a345d13a07d694ef6ebd54fc3738c22a1b299c23e0f8ae7def"
+    },
+    {
+      "assetName": "186104",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 2,
+      "group": "宝墟",
+      "name": "长振",
+      "kind": "饰",
+      "file": "部位图标/长振/长振·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "2792d892069b2b8dde202909463087c60265b68f187766f78501c3de8be04719"
+    },
+    {
+      "assetName": "186105",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 11,
+      "group": "宝墟",
+      "name": "长振",
+      "kind": "佩",
+      "file": "部位图标/长振/长振·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "3499d7685238ced3ec001906c558a1ddb3ec52f0a459c79a9f7122dd14371201"
+    },
+    {
+      "assetName": "188011",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 35,
+      "group": "宝墟",
+      "name": "茂和",
+      "kind": "套装",
+      "file": "套装图标/茂和.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "ef5ba8004f714814dbbef8d267719f009a168ae4673ecdb63c0b3f27ff8d6ae1"
+    },
+    {
+      "assetName": "186111",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 95,
+      "group": "宝墟",
+      "name": "茂和",
+      "kind": "冠",
+      "file": "部位图标/茂和/茂和·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "c871cfb1e942ec4dbb418164c298705e4b8d8dcdc23a60abca0b851cb751ab20"
+    },
+    {
+      "assetName": "186112",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 99,
+      "group": "宝墟",
+      "name": "茂和",
+      "kind": "衣",
+      "file": "部位图标/茂和/茂和·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "fa86615738b623fc036f9f8d4ecf3bbed66eb76bc13d71526292d4400fe047a1"
+    },
+    {
+      "assetName": "186113",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 101,
+      "group": "宝墟",
+      "name": "茂和",
+      "kind": "靴",
+      "file": "部位图标/茂和/茂和·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "5dd9907321cbcf937709106816e07cace1115ed72347c0fb440568284c1411db"
+    },
+    {
+      "assetName": "186114",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 106,
+      "group": "宝墟",
+      "name": "茂和",
+      "kind": "饰",
+      "file": "部位图标/茂和/茂和·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "26fb9d157f16704ba862076212a17bd2c1379b5654393519217fca03ea403b47"
+    },
+    {
+      "assetName": "186115",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 97,
+      "group": "宝墟",
+      "name": "茂和",
+      "kind": "佩",
+      "file": "部位图标/茂和/茂和·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "21495028a4bb8c3b1b75597bc85653aff2549f4e5771c0aa75c6b2fb7909e615"
+    },
+    {
+      "assetName": "188001",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 31,
+      "group": "宝墟",
+      "name": "正音",
+      "kind": "套装",
+      "file": "套装图标/正音.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "6fa48afb4d62e1929550615513779392b5becc2aa75dc211e8adbd822ede0099"
+    },
+    {
+      "assetName": "186011",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 16,
+      "group": "宝墟",
+      "name": "正音",
+      "kind": "冠",
+      "file": "部位图标/正音/正音·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "a8be1948593a79ac0fb39ea2137d0effe261be932f20dbb3bf3dad85e31a784f"
+    },
+    {
+      "assetName": "186012",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 37,
+      "group": "宝墟",
+      "name": "正音",
+      "kind": "衣",
+      "file": "部位图标/正音/正音·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "85a146c1aa067103fe68071ee716db4010d4fcb2975edb119aaba85c435bd6f2"
+    },
+    {
+      "assetName": "186013",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 114,
+      "group": "宝墟",
+      "name": "正音",
+      "kind": "靴",
+      "file": "部位图标/正音/正音·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "c5b71f83eee8609d3ad5684cb3b54a08194557cf47e15b2911efb9d5c489e777"
+    },
+    {
+      "assetName": "186014",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 126,
+      "group": "宝墟",
+      "name": "正音",
+      "kind": "饰",
+      "file": "部位图标/正音/正音·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "4dd0fb864deab3a3e7c086529c68e232ca8826b0ceb6a0ee3d1d78baef71697d"
+    },
+    {
+      "assetName": "186015",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 39,
+      "group": "宝墟",
+      "name": "正音",
+      "kind": "佩",
+      "file": "部位图标/正音/正音·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "8511bac1264f1b72cfa0cd38be470aa3e7c263be2940af5914fa625a34b3b113"
+    },
+    {
+      "assetName": "188006",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 34,
+      "group": "宝墟",
+      "name": "驭衡",
+      "kind": "套装",
+      "file": "套装图标/驭衡.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "52208a697776f92dd3998f770be21cdfa01aa4a763db0dd4ff6b6b0a83cd6db7"
+    },
+    {
+      "assetName": "186061",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 28,
+      "group": "宝墟",
+      "name": "驭衡",
+      "kind": "冠",
+      "file": "部位图标/驭衡/驭衡·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "9c87d75b38d03422c0e60fdedf882b97b40a2125b2765ff7edd93186ffbf3fe1"
+    },
+    {
+      "assetName": "186062",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 7,
+      "group": "宝墟",
+      "name": "驭衡",
+      "kind": "衣",
+      "file": "部位图标/驭衡/驭衡·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "0569de28b3ae2e34e77d6302ac331ddb7a4d1c06dc565aa63731e77c66f555e2"
+    },
+    {
+      "assetName": "186063",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 19,
+      "group": "宝墟",
+      "name": "驭衡",
+      "kind": "靴",
+      "file": "部位图标/驭衡/驭衡·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "e3c6568bfac44e73c9263ed028d2b8f276ae83eb1361a94d5d0e80805f7ef753"
+    },
+    {
+      "assetName": "186064",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 1,
+      "group": "宝墟",
+      "name": "驭衡",
+      "kind": "饰",
+      "file": "部位图标/驭衡/驭衡·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "7c214844a171a1f19b566452d7870a3ce253a2b09a5babfb502586a4a06b2391"
+    },
+    {
+      "assetName": "186065",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 9,
+      "group": "宝墟",
+      "name": "驭衡",
+      "kind": "佩",
+      "file": "部位图标/驭衡/驭衡·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "3cbab42263085897989a1f60cd4551d4154632b5d48da3c5f5c3503475d1f209"
+    },
+    {
+      "assetName": "188014",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 8,
+      "group": "宝墟",
+      "name": "物华",
+      "kind": "套装",
+      "file": "套装图标/物华.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "13458875e2c57fd618de71ec458e77da2375428f6c51c5bd07a25447adf021c4"
+    },
+    {
+      "assetName": "186141",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 160,
+      "group": "宝墟",
+      "name": "物华",
+      "kind": "冠",
+      "file": "部位图标/物华/物华·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "8f75fd11a7330d16f26a949023b82afe53d04b3fc475923ecd1bb1ebe4e1cbb7"
+    },
+    {
+      "assetName": "186142",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 170,
+      "group": "宝墟",
+      "name": "物华",
+      "kind": "衣",
+      "file": "部位图标/物华/物华·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "50688b7719fda299451708915379447c42a76ad06a8ef7d4d701e57939ffa4d8"
+    },
+    {
+      "assetName": "186143",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 171,
+      "group": "宝墟",
+      "name": "物华",
+      "kind": "靴",
+      "file": "部位图标/物华/物华·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "af8141884b06c2ff64599aef6c6208aee58cbf2f7a7b44d9eac4b1b6b418bea7"
+    },
+    {
+      "assetName": "186144",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 40,
+      "group": "宝墟",
+      "name": "物华",
+      "kind": "饰",
+      "file": "部位图标/物华/物华·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "1b736963ac4a23da98bf8955e2152aaeffe09452e7a27517f0a8c322a28f4560"
+    },
+    {
+      "assetName": "186145",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 169,
+      "group": "宝墟",
+      "name": "物华",
+      "kind": "佩",
+      "file": "部位图标/物华/物华·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "4623a65a42c9f77276d9adfd1283dbc6f62c0fbcff886f4359ba1e28819cc414"
+    },
+    {
+      "assetName": "188012",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 15,
+      "group": "宝墟",
+      "name": "栖云",
+      "kind": "套装",
+      "file": "套装图标/栖云.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "3c5d93c251c8350f1064255f96cfc9a553d174d5bbcdebb99f9256795920967b"
+    },
+    {
+      "assetName": "186121",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 41,
+      "group": "宝墟",
+      "name": "栖云",
+      "kind": "冠",
+      "file": "部位图标/栖云/栖云·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "3e93ad1c10b6c4f2aaebe65d2c2d04b0f60822a4746cfd2c9fea2224d0880d65"
+    },
+    {
+      "assetName": "186122",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 54,
+      "group": "宝墟",
+      "name": "栖云",
+      "kind": "衣",
+      "file": "部位图标/栖云/栖云·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "0068ff11d626b5396f9a570c5c3365d45bf2d68d7c692d100fafc875163bdd34"
+    },
+    {
+      "assetName": "186123",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 57,
+      "group": "宝墟",
+      "name": "栖云",
+      "kind": "靴",
+      "file": "部位图标/栖云/栖云·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "810f78bf658f59d952721e5d6576b62f906cd8028c12b05f9f46a69f9850923a"
+    },
+    {
+      "assetName": "186124",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 67,
+      "group": "宝墟",
+      "name": "栖云",
+      "kind": "饰",
+      "file": "部位图标/栖云/栖云·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "3a4ba16febccf404a18b2fbcf4522f207c6ff82faa44a2901453364d2dc11a7a"
+    },
+    {
+      "assetName": "186125",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 50,
+      "group": "宝墟",
+      "name": "栖云",
+      "kind": "佩",
+      "file": "部位图标/栖云/栖云·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "99b6f60a293b61ba9dd07d34569b3491cab754446710d1978f6bd14d948ca69e"
+    },
+    {
+      "assetName": "188013",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 24,
+      "group": "宝墟",
+      "name": "市隐",
+      "kind": "套装",
+      "file": "套装图标/市隐.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "8c7e8e829f6a85a2d72e3a475f8b803939a7c8209905223e04b45578e7049160"
+    },
+    {
+      "assetName": "186131",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 8,
+      "group": "宝墟",
+      "name": "市隐",
+      "kind": "冠",
+      "file": "部位图标/市隐/市隐·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "866698b788edcce917d19c26eff21936f555d5a59f050bce50a0e8469426ea3d"
+    },
+    {
+      "assetName": "186132",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 19,
+      "group": "宝墟",
+      "name": "市隐",
+      "kind": "衣",
+      "file": "部位图标/市隐/市隐·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "3efe6a43a5230801d048e6bc0be8aec72238bfd6f6225056278581f1cf7ffbbb"
+    },
+    {
+      "assetName": "186133",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 22,
+      "group": "宝墟",
+      "name": "市隐",
+      "kind": "靴",
+      "file": "部位图标/市隐/市隐·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "b65d244240c70e8937346f876c1f8626d06a8a107271224f111d71f185f78692"
+    },
+    {
+      "assetName": "186134",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 29,
+      "group": "宝墟",
+      "name": "市隐",
+      "kind": "饰",
+      "file": "部位图标/市隐/市隐·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "1f5c483ba90244212249065bd94a695c6d841ddec71cb835790be7ea20fbe25a"
+    },
+    {
+      "assetName": "186135",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 14,
+      "group": "宝墟",
+      "name": "市隐",
+      "kind": "佩",
+      "file": "部位图标/市隐/市隐·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "62a4b3fda3c46b8e079931b21888bd3b9f195788b9bd03a6dd4b166b1fc27001"
+    },
+    {
+      "assetName": "188004",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 3,
+      "group": "宝墟",
+      "name": "文曲",
+      "kind": "套装",
+      "file": "套装图标/文曲.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "45860ea385a5f83e77ab8be306170785c66a471fd06b792562a4003f0d21ac3d"
+    },
+    {
+      "assetName": "186041",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 192,
+      "group": "宝墟",
+      "name": "文曲",
+      "kind": "冠",
+      "file": "部位图标/文曲/文曲·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "89d0e37a92bc259b9a40748442418331cb7d3522bb9aa772d22613b341e14d5f"
+    },
+    {
+      "assetName": "186042",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 190,
+      "group": "宝墟",
+      "name": "文曲",
+      "kind": "衣",
+      "file": "部位图标/文曲/文曲·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "31f466a8db8f86f03edafbb913e8ffe9eef63ba07d894033c54c7e1a2c8d45d1"
+    },
+    {
+      "assetName": "186043",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 187,
+      "group": "宝墟",
+      "name": "文曲",
+      "kind": "靴",
+      "file": "部位图标/文曲/文曲·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "17404200abdf4bb7d106d7c6f785d9215762f6d6569935b8feb74a5a7347f9ae"
+    },
+    {
+      "assetName": "186044",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 6,
+      "group": "宝墟",
+      "name": "文曲",
+      "kind": "饰",
+      "file": "部位图标/文曲/文曲·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "a67943df047dc2055571635c99feaa61aaccae95ed9c503afd7822086457e675"
+    },
+    {
+      "assetName": "186045",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 25,
+      "group": "宝墟",
+      "name": "文曲",
+      "kind": "佩",
+      "file": "部位图标/文曲/文曲·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "97010eaa22426ea5d6fe2c2ab72d214584b760f1a2216b9ffc4af5ac81eea5ab"
+    },
+    {
+      "assetName": "188003",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 20,
+      "group": "宝墟",
+      "name": "踏破",
+      "kind": "套装",
+      "file": "套装图标/踏破.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "3362aa462631cc01920d90b53a60e383bc02778c142ea1a6ca768d9b12d09bdd"
+    },
+    {
+      "assetName": "186031",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 45,
+      "group": "宝墟",
+      "name": "踏破",
+      "kind": "冠",
+      "file": "部位图标/踏破/踏破·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "9dcfe63a2b864153f573850ea834cf56047fa5f3207cc8a02ba5b999a3b0bdd6"
+    },
+    {
+      "assetName": "186032",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 44,
+      "group": "宝墟",
+      "name": "踏破",
+      "kind": "衣",
+      "file": "部位图标/踏破/踏破·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "4f1a8018aba6a3f5f73699d5949628e3ba9f8706f708669376ac42ae879a41f2"
+    },
+    {
+      "assetName": "186033",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 40,
+      "group": "宝墟",
+      "name": "踏破",
+      "kind": "靴",
+      "file": "部位图标/踏破/踏破·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "aef8afa9b89d8b6630766e6cd04c9505fc92dcdc64cf3524660694a0d7ad4619"
+    },
+    {
+      "assetName": "186034",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 58,
+      "group": "宝墟",
+      "name": "踏破",
+      "kind": "饰",
+      "file": "部位图标/踏破/踏破·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "c7fb2164bf1ec2119758278dcc712caed5dbef35f4f62ebd6a559047679274ce"
+    },
+    {
+      "assetName": "186035",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 55,
+      "group": "宝墟",
+      "name": "踏破",
+      "kind": "佩",
+      "file": "部位图标/踏破/踏破·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "44191f3274bfe6f9e51b2f8d077a4ad86a9caf7910d0b339e02bdd7e356edc84"
+    },
+    {
+      "assetName": "188007",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 43,
+      "group": "宝墟",
+      "name": "德盛",
+      "kind": "套装",
+      "file": "套装图标/德盛.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "6e18e08292ca9cd4e74b19e88ee5803ab6e123d5444ea6e5331429c72187191a"
+    },
+    {
+      "assetName": "186071",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 9,
+      "group": "宝墟",
+      "name": "德盛",
+      "kind": "冠",
+      "file": "部位图标/德盛/德盛·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "c60767dc245ea02c6a425a152d0a950c2fa0b568148346d6653b65e252cff1e3"
+    },
+    {
+      "assetName": "186072",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 7,
+      "group": "宝墟",
+      "name": "德盛",
+      "kind": "衣",
+      "file": "部位图标/德盛/德盛·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "4481075514a4fe6ee73e07fe6b4baea65d4e6884b1de9edf9f17852101682b63"
+    },
+    {
+      "assetName": "186073",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 3,
+      "group": "宝墟",
+      "name": "德盛",
+      "kind": "靴",
+      "file": "部位图标/德盛/德盛·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "d4a0e589597e9ee23aa75158d9afd073a46993f510d1e3d9ca66cab6575b0aba"
+    },
+    {
+      "assetName": "186074",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 21,
+      "group": "宝墟",
+      "name": "德盛",
+      "kind": "饰",
+      "file": "部位图标/德盛/德盛·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "c9bfab0eae8388f1076836e35404245396c014bdb330de662d37c72567f82a38"
+    },
+    {
+      "assetName": "186075",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 18,
+      "group": "宝墟",
+      "name": "德盛",
+      "kind": "佩",
+      "file": "部位图标/德盛/德盛·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "37daaedd39840fb0281cc318304400a2485463ab69d369254b081d79eaf9ae82"
+    },
+    {
+      "assetName": "188009",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 41,
+      "group": "宝墟",
+      "name": "捭阖",
+      "kind": "套装",
+      "file": "套装图标/捭阖.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "c26b5832a07ecf91f2814e0727a49f3c1d16c54f35d646a6595344c5ecbea4d5"
+    },
+    {
+      "assetName": "186091",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 56,
+      "group": "宝墟",
+      "name": "捭阖",
+      "kind": "冠",
+      "file": "部位图标/捭阖/捭阖·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "8a3e2c7636a6a5f0cad895e43c344d3d0330d4c7a89bfb74d71e4a4114d7b270"
+    },
+    {
+      "assetName": "186092",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 52,
+      "group": "宝墟",
+      "name": "捭阖",
+      "kind": "衣",
+      "file": "部位图标/捭阖/捭阖·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "74999888be3a93c9ced560c4cecc98856a05191dd574579404831a2016571451"
+    },
+    {
+      "assetName": "186093",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 48,
+      "group": "宝墟",
+      "name": "捭阖",
+      "kind": "靴",
+      "file": "部位图标/捭阖/捭阖·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "4d1bf72476e467ab41ef3c80fe79dcf992e8594a1fbbdcec94d9d9d90e2dc8c6"
+    },
+    {
+      "assetName": "186094",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 66,
+      "group": "宝墟",
+      "name": "捭阖",
+      "kind": "饰",
+      "file": "部位图标/捭阖/捭阖·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "19a563f5b3dbd0dd9e46e58e5f22f604a58bb1703b68a8e494595e2e4314fc7c"
+    },
+    {
+      "assetName": "186095",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 62,
+      "group": "宝墟",
+      "name": "捭阖",
+      "kind": "佩",
+      "file": "部位图标/捭阖/捭阖·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "7681d3be7a77445280227c174b0f0a4c4973a03966914afa18d7a3c66b4ac950"
+    },
+    {
+      "assetName": "188002",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 10,
+      "group": "宝墟",
+      "name": "流光",
+      "kind": "套装",
+      "file": "套装图标/流光.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "f81968efe84640015d5ed777403e33710af78a85f05344eef30fcafdb5559962"
+    },
+    {
+      "assetName": "186021",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 85,
+      "group": "宝墟",
+      "name": "流光",
+      "kind": "冠",
+      "file": "部位图标/流光/流光·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "aec21806d09f75887667af8bbd4fdb79be96e7370a1b4f5fd3fd1f3df603ca9a"
+    },
+    {
+      "assetName": "186022",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 82,
+      "group": "宝墟",
+      "name": "流光",
+      "kind": "衣",
+      "file": "部位图标/流光/流光·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "6edfbbfeed7cfd69ed236f5cd7666f2e4ded4819f77a0dc1fcdc308c1356bacd"
+    },
+    {
+      "assetName": "186023",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 79,
+      "group": "宝墟",
+      "name": "流光",
+      "kind": "靴",
+      "file": "部位图标/流光/流光·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "f53dd67c124c430dd8ed47780c97db74f4e97cc28b142dfc02fc2f8ef66d2eb4"
+    },
+    {
+      "assetName": "186024",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 92,
+      "group": "宝墟",
+      "name": "流光",
+      "kind": "饰",
+      "file": "部位图标/流光/流光·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "474a6fb9086b69623aad09792cc39f0c80df6caca6ee51eb002745755a719f9d"
+    },
+    {
+      "assetName": "186025",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 90,
+      "group": "宝墟",
+      "name": "流光",
+      "kind": "佩",
+      "file": "部位图标/流光/流光·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "59acfe97d627669da87554b84f9125339d2fecc85fab048438fc8e49faea77d7"
+    },
+    {
+      "assetName": "188005",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 13,
+      "group": "宝墟",
+      "name": "灼华",
+      "kind": "套装",
+      "file": "套装图标/灼华.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "20675892aeae2e8713645b7de98b0a16ebc22f65d26afbbf537d4bed270781d8"
+    },
+    {
+      "assetName": "186051",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 96,
+      "group": "宝墟",
+      "name": "灼华",
+      "kind": "冠",
+      "file": "部位图标/灼华/灼华·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "23d5095c423288d13ac586d366852112ea8801f5bf7504565446be303db202b0"
+    },
+    {
+      "assetName": "186052",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 94,
+      "group": "宝墟",
+      "name": "灼华",
+      "kind": "衣",
+      "file": "部位图标/灼华/灼华·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "1539c5f520878a597de3ff369f4d9e48089e5308985200b599a8220c8127b31a"
+    },
+    {
+      "assetName": "186053",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 93,
+      "group": "宝墟",
+      "name": "灼华",
+      "kind": "靴",
+      "file": "部位图标/灼华/灼华·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "73c36865c408b7572bd418eb9ce5f0ccc6e719f9d71405272ff4a62426bc1811"
+    },
+    {
+      "assetName": "186054",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 100,
+      "group": "宝墟",
+      "name": "灼华",
+      "kind": "饰",
+      "file": "部位图标/灼华/灼华·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "71cff6ecc2486234dc603d1742cfc6bead7b569256587276579408d2ac4db2e2"
+    },
+    {
+      "assetName": "186055",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 98,
+      "group": "宝墟",
+      "name": "灼华",
+      "kind": "佩",
+      "file": "部位图标/灼华/灼华·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "c47bbe02085f80942cf2955ec737c5a697b5c4731900eb328f3d564a97b965b4"
+    },
+    {
+      "assetName": "188008",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 33,
+      "group": "宝墟",
+      "name": "姑射",
+      "kind": "套装",
+      "file": "套装图标/姑射.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "04bf8ede48a0402ed6c11f29c08499a52ef726af438ae19f0ebd1fbf264f0e10"
+    },
+    {
+      "assetName": "186081",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 159,
+      "group": "宝墟",
+      "name": "姑射",
+      "kind": "冠",
+      "file": "部位图标/姑射/姑射·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "e2e6eaf54de6cb8f027587ccf149fe986bbb1654fbba269497e0cefb2d2612b3"
+    },
+    {
+      "assetName": "186082",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 157,
+      "group": "宝墟",
+      "name": "姑射",
+      "kind": "衣",
+      "file": "部位图标/姑射/姑射·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "8fc833365d0a453aafca41e060e0d95e5060d28fb60e5504ff85048a3af298b1"
+    },
+    {
+      "assetName": "186083",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 155,
+      "group": "宝墟",
+      "name": "姑射",
+      "kind": "靴",
+      "file": "部位图标/姑射/姑射·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "582835eaf274db6e2a3e95bf15e28aae7a80fb4ff9fbbb2ff08ee4d441f8e888"
+    },
+    {
+      "assetName": "186084",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 167,
+      "group": "宝墟",
+      "name": "姑射",
+      "kind": "饰",
+      "file": "部位图标/姑射/姑射·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "acb41ce1074e50c464326f956e7ba1a793ed09fd73f1b076e79c667e3a37de17"
+    },
+    {
+      "assetName": "186085",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 164,
+      "group": "宝墟",
+      "name": "姑射",
+      "kind": "佩",
+      "file": "部位图标/姑射/姑射·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "76a9fc0c6dba91653390286e12dada402f62719e9332a13e7d054de34244341f"
+    },
+    {
+      "assetName": "188015",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 17,
+      "group": "幽墟",
+      "name": "承佑",
+      "kind": "套装",
+      "file": "套装图标/承佑.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "dcf1d62db7278f92a3b408313e308fc38b470c6377053050d4297a3764c9ac7d"
+    },
+    {
+      "assetName": "186151",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 59,
+      "group": "幽墟",
+      "name": "承佑",
+      "kind": "冠",
+      "file": "部位图标/承佑/承佑·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "c0631b5e061e8f1df60a4491bf2e98aa6e4a333c8aeccacfa94aaaa239ec1c29"
+    },
+    {
+      "assetName": "186152",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 73,
+      "group": "幽墟",
+      "name": "承佑",
+      "kind": "衣",
+      "file": "部位图标/承佑/承佑·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "ead19a6e5b2e2895faf73554be11706bec39ffb7d85b2000da2eccff85a49af6"
+    },
+    {
+      "assetName": "186153",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 75,
+      "group": "幽墟",
+      "name": "承佑",
+      "kind": "靴",
+      "file": "部位图标/承佑/承佑·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "3551e95f15caa8436cd068dd1abbceafad373c1aa14972d35e9985ca3c0ef26c"
+    },
+    {
+      "assetName": "186154",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 84,
+      "group": "幽墟",
+      "name": "承佑",
+      "kind": "饰",
+      "file": "部位图标/承佑/承佑·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "65e5be6ca914d5c5396554f3571d1a7e474892f7bb8126ef2cecad13f2fcc082"
+    },
+    {
+      "assetName": "186155",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 71,
+      "group": "幽墟",
+      "name": "承佑",
+      "kind": "佩",
+      "file": "部位图标/承佑/承佑·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "fc4ca2f2c4c6d718ac31a0ef22c24d28bd1397eac5d426aff417231faefdb68d"
+    },
+    {
+      "assetName": "188016",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 38,
+      "group": "幽墟",
+      "name": "端华",
+      "kind": "套装",
+      "file": "套装图标/端华.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "3d899b9ade5762bd49a5ced6db490de7b2d2a739a27b3184b9bbe332ae7adfe1"
+    },
+    {
+      "assetName": "186161",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 4,
+      "group": "幽墟",
+      "name": "端华",
+      "kind": "冠",
+      "file": "部位图标/端华/端华·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "22341d9b12ebe66149a9cc49761b52afcc0c92f459b989a5811b0e5bfda2a9fe"
+    },
+    {
+      "assetName": "186162",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 16,
+      "group": "幽墟",
+      "name": "端华",
+      "kind": "衣",
+      "file": "部位图标/端华/端华·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "b947003b1f479a87573a1ef5498cc3e641d9e2efcc8e4958665ae45c43070c80"
+    },
+    {
+      "assetName": "186163",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 20,
+      "group": "幽墟",
+      "name": "端华",
+      "kind": "靴",
+      "file": "部位图标/端华/端华·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "a450afa601587593d18af891f060e433a1383c6ad7dab78b765325d4a2017a02"
+    },
+    {
+      "assetName": "186164",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 26,
+      "group": "幽墟",
+      "name": "端华",
+      "kind": "饰",
+      "file": "部位图标/端华/端华·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "2378f7f6d5c6678bd64f00c12b16cdf68cae66ce180e1b88ca46bcc031b49d52"
+    },
+    {
+      "assetName": "186165",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 11,
+      "group": "幽墟",
+      "name": "端华",
+      "kind": "佩",
+      "file": "部位图标/端华/端华·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "d69edf5a88b23dfb90af9eac80cefa01a8c1fe75a6bc60d8ec0652bce0974425"
+    },
+    {
+      "assetName": "188020",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 42,
+      "group": "幽墟",
+      "name": "离火",
+      "kind": "套装",
+      "file": "套装图标/离火.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "e520642e80dc17e4665f8bce1523f0d18b7b873d08016bd731336ac12548f004"
+    },
+    {
+      "assetName": "186201",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 148,
+      "group": "幽墟",
+      "name": "离火",
+      "kind": "冠",
+      "file": "部位图标/离火/离火·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "4fe646c0ff7e612db2b2249c79eec8800bafa883ab62ebb4d96aad2eff28c75e"
+    },
+    {
+      "assetName": "186202",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 140,
+      "group": "幽墟",
+      "name": "离火",
+      "kind": "衣",
+      "file": "部位图标/离火/离火·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "91e6d354e7a59caad287c2dc88ad63645a4749e5ea3736472fdf1fca7e22d1b7"
+    },
+    {
+      "assetName": "186203",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 139,
+      "group": "幽墟",
+      "name": "离火",
+      "kind": "靴",
+      "file": "部位图标/离火/离火·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "c985a026bc8ee09f8ee628f85b68719158a80d0e95fec8e400fefec5177b0d82"
+    },
+    {
+      "assetName": "186204",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 156,
+      "group": "幽墟",
+      "name": "离火",
+      "kind": "饰",
+      "file": "部位图标/离火/离火·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "bacb783d82cf018fee1627066020559ab03e11e0f04a14f4799d6701f3d3e22e"
+    },
+    {
+      "assetName": "186205",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 154,
+      "group": "幽墟",
+      "name": "离火",
+      "kind": "佩",
+      "file": "部位图标/离火/离火·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "5efa85d7c91a6369359eafcd265c1a1ca5fdec8ca52b8f0969fa8c6e2c9c6305"
+    },
+    {
+      "assetName": "188017",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 6,
+      "group": "幽墟",
+      "name": "沧浪",
+      "kind": "套装",
+      "file": "套装图标/沧浪.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "18ff2bf37764577cb882514cd960ae58d3cfb6de5ada371dab5087bd46a388a0"
+    },
+    {
+      "assetName": "186171",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 172,
+      "group": "幽墟",
+      "name": "沧浪",
+      "kind": "冠",
+      "file": "部位图标/沧浪/沧浪·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "bbb529d2e014d28de052887ecc297f38cce6d86fa8a6a95194108d1ace7f0fd5"
+    },
+    {
+      "assetName": "186172",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 179,
+      "group": "幽墟",
+      "name": "沧浪",
+      "kind": "衣",
+      "file": "部位图标/沧浪/沧浪·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "9cf8622e8b368f8de07194db667c1ea6e043ec87b93de9684490a8640e78a99d"
+    },
+    {
+      "assetName": "186173",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 180,
+      "group": "幽墟",
+      "name": "沧浪",
+      "kind": "靴",
+      "file": "部位图标/沧浪/沧浪·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "223290b370e681d7b3f2e21fe6dbd86e71b763e897dc6edddd81ec35b317f768"
+    },
+    {
+      "assetName": "186174",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 188,
+      "group": "幽墟",
+      "name": "沧浪",
+      "kind": "饰",
+      "file": "部位图标/沧浪/沧浪·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "13658047ecc69d4a2fea028f842bc7ce01471da33ccf438056b10ca22d84bc17"
+    },
+    {
+      "assetName": "186175",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 176,
+      "group": "幽墟",
+      "name": "沧浪",
+      "kind": "佩",
+      "file": "部位图标/沧浪/沧浪·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "2d4ebb23f2a6c96b7c841ed0bb06dddb19f8a91076d91e9a537f9a6a6acc09af"
+    },
+    {
+      "assetName": "188018",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 36,
+      "group": "幽墟",
+      "name": "归云",
+      "kind": "套装",
+      "file": "套装图标/归云.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "cb7fbab433703f068fbd2db860bd81604bfe3216abb2eef7c11494e715df34f5"
+    },
+    {
+      "assetName": "186181",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 130,
+      "group": "幽墟",
+      "name": "归云",
+      "kind": "冠",
+      "file": "部位图标/归云/归云·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "13b9a6372723f493f69352863e89ec8b6db85097916ebb447e302fd8bb3f0cb7"
+    },
+    {
+      "assetName": "186182",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 137,
+      "group": "幽墟",
+      "name": "归云",
+      "kind": "衣",
+      "file": "部位图标/归云/归云·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "10344ec9de5f895a16b69bbf503f6b8c80cc5333c3a989795e390d3c3afdb708"
+    },
+    {
+      "assetName": "186183",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 138,
+      "group": "幽墟",
+      "name": "归云",
+      "kind": "靴",
+      "file": "部位图标/归云/归云·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "c835a93bba5616d8f03c3fcd158fa6cbc5c78963f4b9e339e082ef6d064f61bf"
+    },
+    {
+      "assetName": "186184",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 144,
+      "group": "幽墟",
+      "name": "归云",
+      "kind": "饰",
+      "file": "部位图标/归云/归云·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "0097397790522f7a9b91bfba5df8135e7df8c968cb2ff8dbeb5bea7ce5541307"
+    },
+    {
+      "assetName": "186185",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 136,
+      "group": "幽墟",
+      "name": "归云",
+      "kind": "佩",
+      "file": "部位图标/归云/归云·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "32815e5bb3c134db7140d8e5b452c9dd543b916e45f595bccf8311c1154dbc2a"
+    },
+    {
+      "assetName": "188019",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 0,
+      "group": "幽墟",
+      "name": "飞花",
+      "kind": "套装",
+      "file": "套装图标/飞花.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "8fef53615b2cb59027e3ab11d84d0cd6ae56f68e04b3d73bfeba06247a47a02d"
+    },
+    {
+      "assetName": "186191",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 15,
+      "group": "幽墟",
+      "name": "飞花",
+      "kind": "冠",
+      "file": "部位图标/飞花/飞花·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "1a2252a1a9de7fdd812c10180114787a263254f5c368379e1dd491fccba9f8fb"
+    },
+    {
+      "assetName": "186192",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 24,
+      "group": "幽墟",
+      "name": "飞花",
+      "kind": "衣",
+      "file": "部位图标/飞花/飞花·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "cd96f3c312cadfa920852154e5b43dd8921fc2cc42b9bacd4bcc15ef670fe878"
+    },
+    {
+      "assetName": "186193",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 25,
+      "group": "幽墟",
+      "name": "飞花",
+      "kind": "靴",
+      "file": "部位图标/飞花/飞花·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "9d395a10aa863ab5df2a2c71b6b3786d66b714d45f5f0f49e1cd1fdda0985756"
+    },
+    {
+      "assetName": "186194",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 37,
+      "group": "幽墟",
+      "name": "飞花",
+      "kind": "饰",
+      "file": "部位图标/飞花/飞花·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "e596e1de132d05a02042bbe52276f5857c96b47d9b1d3f58733d9bd2d616368e"
+    },
+    {
+      "assetName": "186195",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 23,
+      "group": "幽墟",
+      "name": "飞花",
+      "kind": "佩",
+      "file": "部位图标/飞花/飞花·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "16d2bf6f918a2ccc7b57c7b6509bc2776ad74b79c4914ec608798d76c867a2bf"
+    },
+    {
+      "assetName": "188021",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 4,
+      "group": "幽墟",
+      "name": "风荷",
+      "kind": "套装",
+      "file": "套装图标/风荷.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "b8ccd72e75d4e0aa7365d41c60a2594b54cef607b5e504382967c5f6fb4e08ca"
+    },
+    {
+      "assetName": "186206",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 146,
+      "group": "幽墟",
+      "name": "风荷",
+      "kind": "冠",
+      "file": "部位图标/风荷/风荷·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "3f8ac137ff47f65a699c2a2c4f2acd2fc1fc0b4f81114b3a94967e41def1a88e"
+    },
+    {
+      "assetName": "186207",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 143,
+      "group": "幽墟",
+      "name": "风荷",
+      "kind": "衣",
+      "file": "部位图标/风荷/风荷·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "28a64a0eefb2193ca43692e2c92aa9380984e10aa8cbeae1884778cec4864993"
+    },
+    {
+      "assetName": "186208",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 162,
+      "group": "幽墟",
+      "name": "风荷",
+      "kind": "靴",
+      "file": "部位图标/风荷/风荷·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "9abd0d6aa3e655f89047581ad0aa4b99cadcc6a01e857b62e5fc7c457b98318b"
+    },
+    {
+      "assetName": "186209",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 161,
+      "group": "幽墟",
+      "name": "风荷",
+      "kind": "饰",
+      "file": "部位图标/风荷/风荷·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "831c151c1bf4c6698e58e10c48ee83fbe931e852ce1f36b9350d08e7f6a14e51"
+    },
+    {
+      "assetName": "186210",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 42,
+      "group": "幽墟",
+      "name": "风荷",
+      "kind": "佩",
+      "file": "部位图标/风荷/风荷·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "a05923960d3ca56fe6f5bda4784dc02655a6e86b50f97f68ee78793493be9570"
+    },
+    {
+      "assetName": "188022",
+      "layer": "初始",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/allassetsininitial/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 27,
+      "group": "幽墟",
+      "name": "团棉",
+      "kind": "套装",
+      "file": "套装图标/团棉.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "d27d836911c16ab08716eb16f392882cdf7a6220e32e5f95d7219396307f5880"
+    },
+    {
+      "assetName": "186211",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 38,
+      "group": "幽墟",
+      "name": "团棉",
+      "kind": "冠",
+      "file": "部位图标/团棉/团棉·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "cb49bc394f9b0fb04ab26dc2c065e8abf9160c9a304d7c91add45f5c7ec9173f"
+    },
+    {
+      "assetName": "186212",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 31,
+      "group": "幽墟",
+      "name": "团棉",
+      "kind": "衣",
+      "file": "部位图标/团棉/团棉·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "e59a6c1c9950aa59f9a6c5bc1c60cecdbb3f4533b6db309cf0a8fa18e9eceb68"
+    },
+    {
+      "assetName": "186213",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 27,
+      "group": "幽墟",
+      "name": "团棉",
+      "kind": "靴",
+      "file": "部位图标/团棉/团棉·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "507ac9664b6278c28a9c2b77f8fb028d8bbf4dbff85550bf7fd52454800a300c"
+    },
+    {
+      "assetName": "186214",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 51,
+      "group": "幽墟",
+      "name": "团棉",
+      "kind": "饰",
+      "file": "部位图标/团棉/团棉·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "27014faf79208d84f79d8748d37dde386956c5c31c1a1c5f808d8eb476bd3099"
+    },
+    {
+      "assetName": "186215",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 47,
+      "group": "幽墟",
+      "name": "团棉",
+      "kind": "佩",
+      "file": "部位图标/团棉/团棉·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "535973d37e9ac387b9bc8a956927cadb0db231bf2652a8bfaa965f2d6f00b2d8"
+    },
+    {
+      "assetName": "188024",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 135,
+      "group": "幽墟",
+      "name": "乾天",
+      "kind": "套装",
+      "file": "套装图标/乾天.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "f5b7b4f832f8aa42d5eb50e16974d4a98117a6310c40b43da4351a93bad135bc"
+    },
+    {
+      "assetName": "186241",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 117,
+      "group": "幽墟",
+      "name": "乾天",
+      "kind": "冠",
+      "file": "部位图标/乾天/乾天·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "6cfaf20180889bda1531a068067f39bdc0c214ee5b3e51c643d49be7e46ec1fd"
+    },
+    {
+      "assetName": "186242",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 111,
+      "group": "幽墟",
+      "name": "乾天",
+      "kind": "衣",
+      "file": "部位图标/乾天/乾天·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "0fad055fb792a4a3b22fda43f51aaebac5b08c10c24323c9672718fd90102574"
+    },
+    {
+      "assetName": "186243",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 109,
+      "group": "幽墟",
+      "name": "乾天",
+      "kind": "靴",
+      "file": "部位图标/乾天/乾天·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "1f9511956e30ceb489f0000a23d6a9ae0b4f4887e1e291b13e8e3f7613e61749"
+    },
+    {
+      "assetName": "186244",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 129,
+      "group": "幽墟",
+      "name": "乾天",
+      "kind": "饰",
+      "file": "部位图标/乾天/乾天·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "4964e0fe6489c4e745b383e480433b0cad674683cfff335faef3e8d43a08681b"
+    },
+    {
+      "assetName": "186245",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 125,
+      "group": "幽墟",
+      "name": "乾天",
+      "kind": "佩",
+      "file": "部位图标/乾天/乾天·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "dbc4c049de18c308d927e46e0012a2db2d4acef959c7d03ba86fb417ee479d8d"
+    },
+    {
+      "assetName": "188025",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 133,
+      "group": "幽墟",
+      "name": "坤地",
+      "kind": "套装",
+      "file": "套装图标/坤地.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "73ae5334e6f313736057ba268da2d3cb531014a69b4cc30b6552537e5caf1388"
+    },
+    {
+      "assetName": "186251",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 2,
+      "group": "幽墟",
+      "name": "坤地",
+      "kind": "冠",
+      "file": "部位图标/坤地/坤地·冠.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "dd5df647afd2604a7ed7f88b85b5865a4c0cbc34452ccc8261d23921123acfca"
+    },
+    {
+      "assetName": "186252",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 189,
+      "group": "幽墟",
+      "name": "坤地",
+      "kind": "衣",
+      "file": "部位图标/坤地/坤地·衣.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "8507a8efab296cca70b29f241857e64876eb6e524d1748f0bb8ad44d7b53efe1"
+    },
+    {
+      "assetName": "186253",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 186,
+      "group": "幽墟",
+      "name": "坤地",
+      "kind": "靴",
+      "file": "部位图标/坤地/坤地·靴.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "a5d119b315400b22ee35da46aa1689dfc76b937730af7b5a8790f3b0869875df"
+    },
+    {
+      "assetName": "186254",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 12,
+      "group": "幽墟",
+      "name": "坤地",
+      "kind": "饰",
+      "file": "部位图标/坤地/坤地·饰.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "ad1ebc7df0cbb41b091cbaee05d8a7b9e9722872fc91105ca5779ecf2992f69d"
+    },
+    {
+      "assetName": "186255",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 10,
+      "group": "幽墟",
+      "name": "坤地",
+      "kind": "佩",
+      "file": "部位图标/坤地/坤地·佩.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "3fd8d3fa2909aa7605f01f0327616be7863abba1bc30e5e469a56b701fdf3a35"
+    },
+    {
+      "assetName": "186231",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 158,
+      "group": null,
+      "name": null,
+      "kind": "部位",
+      "file": "未定名/186231.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "809b0731687bef146864ee94efd39be59f811425360894959f1ce0da6cb85870"
+    },
+    {
+      "assetName": "186232",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 151,
+      "group": null,
+      "name": null,
+      "kind": "部位",
+      "file": "未定名/186232.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "db88acb4b23c82bccd96e026c440f40ee7c64887fd60c72b710546c635b0d393"
+    },
+    {
+      "assetName": "186233",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 149,
+      "group": null,
+      "name": null,
+      "kind": "部位",
+      "file": "未定名/186233.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "3990cfcc3e025785423865ad86f0c28db5a09ffc22d42d580a2f82ba2a931934"
+    },
+    {
+      "assetName": "186234",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 166,
+      "group": null,
+      "name": null,
+      "kind": "部位",
+      "file": "未定名/186234.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "851678b918e6ec2b553628c8255854262a0515bed8aeb36cdcc2d161ae08f389"
+    },
+    {
+      "assetName": "186235",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 163,
+      "group": null,
+      "name": null,
+      "kind": "部位",
+      "file": "未定名/186235.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "f8def4afd5995eff7327c2ecb7218670df686201fe64e7513f19f4c574b01114"
+    },
+    {
+      "assetName": "188023",
+      "layer": "基础",
+      "source": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/combine.bundle",
+      "bundleBlock": 121,
+      "group": null,
+      "name": null,
+      "kind": "套装",
+      "file": "未定名/188023.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "6e12daf43b9a72271e5a724c3488cf690b8dcf336a1a2a3248521ecdcd8d6fa3"
+    }
+  ],
+  "skipped": [
+    {
+      "file": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/186261.png.bundle",
+      "reason": "PM03EN"
+    },
+    {
+      "file": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/186262.png.bundle",
+      "reason": "PM03EN"
+    },
+    {
+      "file": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/186263.png.bundle",
+      "reason": "PM03EN"
+    },
+    {
+      "file": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/186264.png.bundle",
+      "reason": "PM03EN"
+    },
+    {
+      "file": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/186265.png.bundle",
+      "reason": "PM03EN"
+    },
+    {
+      "file": "wcfhl/wcfhl_Data/StreamingAssets/bundles/gui/sprites/equipmenticon/188026.png.bundle",
+      "reason": "PM03EN"
+    }
+  ]
+}

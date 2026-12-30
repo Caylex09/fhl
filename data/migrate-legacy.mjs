@@ -1,0 +1,2 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+const orig=JSON.parse(readFileSync(new URL('legacy-presets.json',import.meta.url),'utf8').replace(/^\uFEFF/,''));const sets=JSON.parse(readFileSync(new URL('gear.json',import.meta.url),'utf8'));for(const c of orig.chars)for(const r of c.items){r.type=Object.keys(sets.sets).find(t=>sets.sets[t].includes(c.set))||'自定义';r.set=r.type==='自定义'?c.set:(sets.sets[r.type].includes(c.set)?c.set:'');}writeFileSync(new URL('legacy-presets.json',import.meta.url),JSON.stringify(orig,null,2)+'\n');

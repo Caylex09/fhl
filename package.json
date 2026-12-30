@@ -1,0 +1,16 @@
+{
+  "name": "wcfhl-player-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "prepare-assets": "python -X utf8 data/prepare-roster-art.py",
+    "package": "npm run build && node scripts/package-pages.mjs",
+    "pretest": "npm run build",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check data/build.mjs && node --check scripts/build-site.mjs && node --check scripts/package-pages.mjs && node --check scripts/preview.mjs && node --check assets/common.js && node --check assets/plans.js && node --check assets/reforge.js && node --check assets/reference.js && npm test",
+    "preview": "node scripts/preview.mjs"
+  }
+}

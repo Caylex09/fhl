@@ -1,0 +1,37 @@
+{
+  "pages": [
+    {
+      "file": "index.html",
+      "label": "首页",
+      "icon": "home",
+      "mainClass": "home-shell",
+      "title": "首页 · 忘川工具箱",
+      "description": "忘川风华录玩家工具，提供灵器洗练清单和名士、灵器图鉴。",
+      "scripts": ["assets/plans.js", "assets/common.js"]
+    },
+    {
+      "file": "people.html",
+      "label": "名士图鉴",
+      "icon": "people",
+      "title": "名士图鉴 · 忘川工具箱",
+      "description": "按姓名、品级和素材筛选忘川风华录名士，预览头像、卡面和立绘。",
+      "scripts": ["assets/common.js", "assets/reference.js"]
+    },
+    {
+      "file": "gear.html",
+      "label": "灵器图鉴",
+      "icon": "gear",
+      "title": "灵器图鉴 · 忘川工具箱",
+      "description": "查看忘川风华录宝墟、幽墟套装及灵器部位的主灵韵和辅灵韵候选。",
+      "scripts": ["assets/common.js", "assets/reference.js"]
+    },
+    {
+      "file": "reforge.html",
+      "label": "洗练清单",
+      "icon": "checklist",
+      "title": "洗练清单 · 忘川工具箱",
+      "description": "忘川风华录灵器洗练清单，按名士和部位记录套装、词条、备注与完成进度。",
+      "scripts": ["assets/plans.js", "assets/common.js", "assets/reforge.js"]
+    }
+  ]
+}
