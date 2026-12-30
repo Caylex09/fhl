@@ -124,4 +124,7 @@ for (const [name, html] of builtPages) {
   await writeFile(target, html, 'utf8');
 }
 await writeFile(path.join(output, '.nojekyll'), '');
-console.log('Built ' + pages.length + ' pages and ' + (published.size + 1) + ' files in dist/');
+const customDomain = (await readFile(path.join(root, 'CNAME'), 'utf8')).trim();
+if (!/^(?:[a-z0-9-]+\.)+[a-z]{2,}$/i.test(customDomain)) throw new Error('CNAME must contain one valid domain name');
+await writeFile(path.join(output, 'CNAME'), customDomain + '\n', 'utf8');
+console.log('Built ' + pages.length + ' pages and ' + (published.size + 2) + ' files in dist/');

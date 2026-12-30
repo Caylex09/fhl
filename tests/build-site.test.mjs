@@ -11,6 +11,9 @@ const read = source => readFile(new URL('../' + source, import.meta.url), 'utf8'
 const siteFooter = /<footer class="shell site-footer">[\s\S]*?<\/footer>/g;
 
 test('shared layout is the only source for favicon, navigation and page landmarks', async () => {
+  assert.equal((await read('CNAME')).trim(), 'fhl.cyx2009.top');
+  assert.equal((await read('dist/CNAME')).trim(), 'fhl.cyx2009.top');
+  assert.equal(await read('dist/.nojekyll'), '');
   const template = await read('src/site-template.html');
   assert.equal(template.match(/rel="icon"/g).length, 1);
   assert.equal(template.match(siteFooter)?.length, 1);
